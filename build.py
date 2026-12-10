@@ -37,13 +37,15 @@ if '--check' in sys.argv:
 out.mkdir(exist_ok=True)
 shutil.copytree(root/'assets',out/'assets',dirs_exist_ok=True)
 shutil.copy(root/'style.css',out)
+for icon in ('car-touch-v1.png', 'favicon.ico'):
+    shutil.copy(root/'assets'/icon, out/icon)
 (out/'.nojekyll').touch()
 
 def link(url,label):
     return f'<a href="{e(url)}">{e(label)}</a>'
 
 def page(file,title,body):
-    (out/file).write_text(f'''<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} ｜ 車のかたち</title><link rel="stylesheet" href="style.css"><header><div class="mast">月刊 <b>車のかたち</b></div><nav aria-label="主要メニュー">{link("index.html","最新号")}{link("archive.html","過去号")}{link("themes.html","テーマ別")}</nav></header><main>{body}</main><footer>月刊 車のかたち</footer></html>''')
+    (out/file).write_text(f'''<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} ｜ 車のかたち</title><link rel="stylesheet" href="style.css"><link rel="apple-touch-icon" sizes="180x180" href="car-touch-v1.png"><link rel="icon" href="favicon.ico" type="image/x-icon"></head><body><header><div class="mast">月刊 <b>車のかたち</b></div><nav aria-label="主要メニュー">{link("index.html","最新号")}{link("archive.html","過去号")}{link("themes.html","テーマ別")}</nav></header><main>{body}</main><footer>月刊 車のかたち</footer></body></html>''')
 
 def photo(p,hero=False):
     loading='eager' if hero else 'lazy'
