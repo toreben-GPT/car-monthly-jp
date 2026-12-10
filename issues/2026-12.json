@@ -1,0 +1,135 @@
+{
+  "title": "2026年12月号",
+  "period": "2026年11月11日〜12月10日",
+  "cutoff": "2026-12-10",
+  "articles": [
+    {
+      "id": "camry",
+      "model": "TOYOTA CAMRY",
+      "title": "ケンタッキーから来る、新しいカムリ",
+      "theme": "セダン",
+      "date": "2026-11-25",
+      "status": "日本発売予定｜12月23日",
+      "body": "低い鼻先から左右へ伸びるハンマーヘッドの線。新型は後ろ姿にも同じモチーフを繰り返し、横幅を強調した。日本に導入するハイブリッド車を生産するのは、米国ケンタッキー工場だ。\n室内を見ると、Zには黒と明るいフロマージュの公式写真がある。同じ車でも、ダッシュボードから座面へ視線を移したときの印象が変わる。写真で見比べたい。",
+      "price": "G 430万円／Z 520万円（日本・税込希望小売価格、リサイクル料金別）",
+      "sources": [
+        [
+          "トヨタ自動車・発表と写真",
+          "https://global.toyota/jp/newsroom/toyota/44987379.html"
+        ],
+        [
+          "トヨタイムズ・仕様と価格",
+          "https://toyotatimes.jp/toyota_news/1119_2.html"
+        ]
+      ],
+      "photos": [
+        {
+          "file": "camry-1.webp",
+          "width": 1120,
+          "height": 630,
+          "alt": "カムリZの外観。シルバーメタリックの車体",
+          "source": "https://global.toyota/pages/news/images/2026/11/25/1330/20261125_01_01_s.jpg",
+          "credit": "トヨタ自動車",
+          "terms": "https://global.toyota/jp/downloadable-assets/index.html"
+        },
+        {
+          "file": "camry-4.webp",
+          "width": 1120,
+          "height": 630,
+          "alt": "カムリZのブラック内装",
+          "source": "https://global.toyota/pages/news/images/2026/11/25/1330/20261125_01_04_s.jpg",
+          "credit": "トヨタ自動車",
+          "terms": "https://global.toyota/jp/downloadable-assets/index.html"
+        },
+        {
+          "file": "camry-11.webp",
+          "width": 1120,
+          "height": 630,
+          "alt": "カムリZのフロマージュ内装",
+          "source": "https://global.toyota/pages/news/images/2026/11/25/1330/20261125_01_11_s.jpg",
+          "credit": "トヨタ自動車",
+          "terms": "https://global.toyota/jp/downloadable-assets/index.html"
+        },
+        {
+          "file": "camry-2.webp",
+          "width": 1120,
+          "height": 630,
+          "alt": "別角度から見たシルバーメタリックのカムリZ",
+          "source": "https://global.toyota/pages/news/images/2026/11/25/1330/20261125_01_02_s.jpg",
+          "credit": "トヨタ自動車",
+          "terms": "https://global.toyota/jp/downloadable-assets/index.html"
+        }
+      ]
+    },
+    {
+      "id": "fj",
+      "model": "LAND CRUISER FJ",
+      "title": "丸目を選べるFJ、改良のポイントは顔まわり",
+      "theme": "SUV",
+      "date": "2026-12-01",
+      "status": "日本発売予定｜2027年1月18日",
+      "body": "今回の一部改良で、VXに丸目のBi-Beam LEDヘッドランプを選べるようになる。顔つきを変えたい人が注文時に選ぶメーカーオプションだ。\n一方、前後の角やリヤのガーニッシュを替えるアドベンチャーバンパーセットは販売店装着。写真のVXはオプション装着車で、標準車と区別して見たい。",
+      "price": "引用資料に価格記載なし",
+      "sources": [
+        [
+          "トヨタ自動車・一部改良発表",
+          "https://global.toyota/jp/newsroom/toyota/45007445.html"
+        ]
+      ],
+      "photos": [
+        {
+          "file": "fj-1.webp",
+          "width": 1120,
+          "height": 630,
+          "alt": "外装オプションを装着したランドクルーザーFJ VX",
+          "source": "https://global.toyota/pages/news/images/2026/12/01/1330/20261201_01_01_s.jpg",
+          "credit": "トヨタ自動車",
+          "terms": "https://global.toyota/jp/downloadable-assets/index.html"
+        },
+        {
+          "file": "fj-3.webp",
+          "width": 1120,
+          "height": 790,
+          "alt": "メーカーオプションの丸目LEDヘッドランプ",
+          "source": "https://global.toyota/pages/news/images/2026/12/01/1330/20261201_01_03_s.jpg",
+          "credit": "トヨタ自動車",
+          "terms": "https://global.toyota/jp/downloadable-assets/index.html"
+        }
+      ]
+    },
+    {
+      "id": "corvette",
+      "model": "CHEVROLET CORVETTE",
+      "title": "ピットで差がつく、コルベットの進化",
+      "theme": "アメリカ車",
+      "date": "2026-12-08",
+      "status": "米国で技術発表｜競技専用車",
+      "body": "Z06 GT3.R EVOは、前型と並べても輪郭がよく似ている。違いは左右のフロントに一枚ずつ備えた空力部品と、後部ウイングの角度を外から変えられる調整機構。整備士はデッキリッドを外す手間が省ける。\n5.5リッター自然吸気V8を受け継ぎ、制御装置と冷却系も更新。初戦は2027年のデイトナ24時間を予定している。",
+      "price": "競技車両。引用資料に価格記載なし",
+      "sources": [
+        [
+          "Chevrolet・EVOの技術発表",
+          "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2026/dec/1208-gt3r-evo.html"
+        ]
+      ],
+      "photos": []
+    },
+    {
+      "id": "nightingale",
+      "model": "ROLLS-ROYCE",
+      "title": "全長5.76メートルを、ふたりのために",
+      "theme": "欧州・高級車",
+      "date": "2026-04-14",
+      "status": "年間回顧｜世界発表・招待制",
+      "body": "プロジェクト・ナイチンゲールは、長いボンネットと低く絞ったテールの間に、ふたり分の席を置いた電動オープン。発想の源は1920年代の実験車EXだ。電動化で大きな冷却用開口が不要になり、縦長のライトとグリルの間には広い面が残った。\n車内の光の配列は、ナイチンゲールのさえずりの波形から描き起こした。世界100台の計画で、発表時の納車開始予定は2028年。",
+      "price": "日本での販売条件・価格は引用資料に記載なし",
+      "sources": [
+        [
+          "Rolls-Royce Motor Cars・発表資料",
+          "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0457093EN?language=en"
+        ]
+      ],
+      "photos": []
+    }
+  ]
+}
