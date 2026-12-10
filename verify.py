@@ -33,10 +33,10 @@ with TemporaryDirectory() as directory, sync_playwright() as pw:
         for file in docs.glob('*.html'):
             assert page.goto(urljoin(base,file.name)).ok
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
-            for rel, expected in [('apple-touch-icon', 'car-touch-v1.png'), ('icon', 'favicon.ico')]:
-                href = page.locator(f'head link[rel="{rel}"]').get_attribute('href')
-                assert href == expected
-                assert page.request.get(urljoin(page.url, href)).ok
+            href = page.locator('head link[rel="apple-touch-icon"]').get_attribute('href')
+            assert href == 'car-touch-v1.png'
+            assert page.request.get(urljoin(page.url, href)).ok
+            assert page.locator('head link[rel="icon"]').get_attribute('href').startswith('data:image/svg+xml,')
             assert page.evaluate('''async () => {
                 const image = new Image();
                 image.src = document.querySelector('link[rel="apple-touch-icon"]').href;
