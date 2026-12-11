@@ -11,13 +11,31 @@
   "engine": "4,394 cc",
   "size": "5,065 × 2,005 × 1,870 mm",
   "price": "38,000,000円（日本・税込メーカー希望小売価格、全2色・各色限定1台）",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "sources": [
     [
       "rangerover.com　車両紹介・発表資料",
       "https://www.rangerover.com/ja-jp/range-rover/special-edition/2026/bespoke-sv-patina-edition.html"
+    ],
+    [
+      "Jaguar Land Rover Media｜The New Range Rover SV image pack, MY22 SV Serenity LWB",
+      "https://media.jlr.com/corporate/image-packs/new-range-rover-sv"
     ]
   ],
   "gallery": "https://www.rangerover.com/ja-jp/range-rover/special-edition/2026/bespoke-sv-patina-edition.html",
-  "photos": []
+  "photos": [
+    {
+      "file": "range-rover-sv-serenity-lwb-2022.webp",
+      "width": 1024,
+      "height": 516,
+      "alt": "公式画像：2022年型 Range Rover SV Serenity LWB（ロングホイールベース）の外観。図鑑の対象である2026年日本向けBespoke SV Patina Edition（標準ホイールベース）とは年式・仕様・ホイールベースが異なる参考写真。Patina Editionの実車写真ではない。",
+      "source": "https://media.jlr.com/corporate/image-packs/new-range-rover-sv",
+      "credit": "Jaguar Land Rover Limited / JLR Media",
+      "terms": "https://media.jlr.com/range-rover/en-us/user-licence",
+      "license": "JLR Media User Licence（非商用利用。出典・ライセンスURI表示）",
+      "edit": "JLR MediaのLow Res配布JPEGを比率維持でWebP品質82に変換。サイズ1024×516を維持。",
+      "title": "THE NEW RANGE ROVER SV SERENITY LWB — RR_22MY_02_LWB_SV_Serenity_261021_041_DX.jpg",
+      "view": "外観"
+    }
+  ]
 }

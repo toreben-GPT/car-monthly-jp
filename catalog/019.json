@@ -11,7 +11,7 @@
   "engine": "1,995 cc",
   "size": "4,320 × 1,930 × 1,840 mm",
   "price": "8,990,000円（日本・税込、140台限定）",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "sources": [
     [
       "stellantis.jp　車両紹介・発表資料",
@@ -20,8 +20,39 @@
     [
       "ジープ ジャパン｜限定車の主要諸元・装備（PDF）",
       "https://www.jeep-japan.com/content/dam/cross-regional/apac/jeep/ja_jp/special-models/jeep_2026_wrangler_rubicon/webspec_2dr-Rubicon_260910_v2.pdf"
+    ],
+    [
+      "Jeep/Stellantis｜2024年型Wranglerの新内装・12.3インチ画面",
+      "https://media.stellantisnorthamerica.com/newsrelease.do?id=25638"
     ]
   ],
   "gallery": "https://www.stellantis.jp/news/20260910_jeep_wrangler_rubicon_2-door_final_edition?hs_amp=true",
-  "photos": []
+  "photos": [
+    {
+      "file": "jeep-wrangler-unlimited-interior-2024.webp",
+      "width": 1200,
+      "height": 675,
+      "alt": "米国・2024年型 Wrangler Unlimited 4ドアの運転席とダッシュボード。JL世代の2024年改良後（12.3インチ画面）。グレード未確認。図鑑の対象は日本・2026年型 Rubicon 2-Door Final Edition。",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Jeep_Wrangler_Unlimited_interior.jpg",
+      "credit": "deathpallie325",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "edit": "比率を保ち長辺1200px以内へ縮小、WebP品質82に変換",
+      "title": "2024 Jeep Wrangler Unlimited interior",
+      "view": "内装"
+    },
+    {
+      "file": "wrangler-2door-2025-exterior.webp",
+      "width": 1200,
+      "height": 779,
+      "alt": "カナダ・2025年型Jeep Wrangler 2-Door Sport（Joose色）の外観。日本・2026年型Rubicon 2-Door Final Editionとは年式・市場・グレード・色が異なる。JL世代・2ドアの参考写真。",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Jeep_Wrangler_2-Door_Sport_in_Joose,_front_right,_2025-08-24.jpg",
+      "credit": "Elise240SX",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license": "CC BY-SA 4.0",
+      "edit": "比率を保ち長辺1200pxに縮小、WebP品質82に変換",
+      "title": "2025 Jeep Wrangler 2-Door Sport in Joose, front right, 2025-08-24",
+      "view": "外観"
+    }
+  ]
 }

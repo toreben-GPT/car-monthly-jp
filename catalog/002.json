@@ -11,7 +11,7 @@
   "engine": "6.75 L",
   "size": "5,545 × 2,000 × 1,570 mm（国土交通省申請値）",
   "price": "日本の税込価格は一次資料で未確認。参考：米国2027年型は368,000米ドルから（現地正規販売店掲載額、税・諸費用の扱いは未確認）。",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "sources": [
     [
       "ロールス・ロイス・モーター・カーズ広島｜日本標準車の寸法・車両写真",
@@ -27,5 +27,19 @@
     ]
   ],
   "gallery": "https://rolls-roycemotorcars-balcom.com/lineup/ghost-series-ii/",
-  "photos": []
+  "photos": [
+    {
+      "file": "ghost-2025-exterior-commons.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "米国・2025年型Rolls-Royce Ghostの展示車を正面斜めから撮影。2025年のGhost Series II標準車として掲載。背景の白い車はCullinanで、対象ページの仕様を示す写真ではない。撮影車の装備・市場仕様は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Rolls-Royce_Ghost.jpg",
+      "credit": "Oleg Yunakov",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license": "CC BY-SA 4.0",
+      "edit": "比率を保ち長辺1200pxに縮小、WebP品質82に変換",
+      "title": "2025 Rolls-Royce Ghost",
+      "view": "外観"
+    }
+  ]
 }

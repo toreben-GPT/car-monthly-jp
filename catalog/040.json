@@ -40,6 +40,19 @@
       "edit": "原写真の比率を保って縮小・WebP変換",
       "title": "Osaka Auto Messe 2025 (58) - Honda CIVIC TYPE R RACING BLACK Package (6BA-FL5)",
       "view": "内装"
+    },
+    {
+      "file": "civic-type-r-fl5-exterior-commons.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "日本・2022年に撮影されたFL5型Civic Type Rのフロント外観。図鑑対象のRACING BLACK Packageではなく、通常仕様の参考写真。撮影車のグレードは未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_CIVIC_TYPE_R_(FL5)_front.jpg",
+      "credit": "Tokumeigakarinoaoshima",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license": "CC BY-SA 4.0",
+      "edit": "比率を保ち長辺1200pxに縮小、WebP品質82に変換",
+      "title": "Honda CIVIC TYPE R (FL5) front",
+      "view": "外観"
     }
   ]
 }

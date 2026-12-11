@@ -45,6 +45,19 @@
       "edit": "原写真の比率を保って縮小・WebP変換",
       "view": "外観",
       "title": "Ford Bronco (6th generation) Badlands 1X7A0211"
+    },
+    {
+      "file": "ford-bronco-interior-2022.webp",
+      "width": 1200,
+      "height": 675,
+      "alt": "米国・2022年型 Ford Bronco 4ドアのダッシュボード。グレードは未確認。図鑑の基本情報は米国・2026年 Badlands 4ドア。",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Ford_Bronco_interior.jpg",
+      "credit": "deathpallie325",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license": "CC BY-SA 4.0",
+      "edit": "比率を保ち長辺1200px以内へ縮小、WebP品質82に変換",
+      "title": "2022 Ford Bronco interior",
+      "view": "内装"
     }
   ]
 }

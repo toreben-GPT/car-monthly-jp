@@ -49,6 +49,19 @@
       "edit": "原写真の比率を保って縮小・WebP変換",
       "view": "外観",
       "title": "Aston Martin DB12 1X7A1934"
+    },
+    {
+      "file": "db12-interior-2023.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "2023年6月のConcours d'Elegance Suisseで撮影されたAston Martin DB12クーペの運転席とダッシュボード。グレード・注文仕様は未確認。図鑑の対象は日本DB12クーペ、2023年発表世代。",
+      "source": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB12_03.jpg",
+      "credit": "Arnaud 25",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "Commonsの960pxサムネイルを比率維持でWebP品質82に変換",
+      "view": "内装",
+      "title": "Aston Martin DB12 03"
     }
   ]
 }

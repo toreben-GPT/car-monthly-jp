@@ -23,5 +23,32 @@
     ]
   ],
   "gallery": "https://www.lincoln.com/luxury-suvs/navigator/2026/models/premiere/",
-  "photos": []
+  "photos": [
+    {
+      "file": "navigator-exterior-2025.webp",
+      "width": 1200,
+      "height": 720,
+      "alt": "米国・2025年型リンカーン ナビゲーターの外観。第5世代。撮影車のグレード未確認。図鑑の基本情報は米国・2026年型Premiere 4×4標準ホイールベース。",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Lincoln_Navigator,_front_5.16.25.jpg",
+      "credit": "Kevauto",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license": "CC BY-SA 4.0",
+      "edit": "比率を保ち長辺1200px以内へ縮小、WebP品質82に変換",
+      "title": "2025 Lincoln Navigator, front 5.16.25",
+      "view": "外観"
+    },
+    {
+      "file": "navigator-dashboard-2025.webp",
+      "width": 1200,
+      "height": 676,
+      "alt": "米国・2025年型リンカーン ナビゲーターの運転席とダッシュボード。第5世代、グレード未確認。図鑑の基本情報は米国・2026年型Premiere 4×4標準ホイールベース。",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Lincoln_Navigator_dashboard.jpg",
+      "credit": "Baron Maddock",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC BY 4.0",
+      "edit": "比率を保ち長辺1200px以内へ縮小、WebP品質82に変換",
+      "title": "2025 Lincoln Navigator dashboard",
+      "view": "内装"
+    }
+  ]
 }
