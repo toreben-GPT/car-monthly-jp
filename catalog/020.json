@@ -1,0 +1,54 @@
+{
+  "id": 20,
+  "brand_id": "dodge",
+  "brand": "ダッジ",
+  "brand_en": "Dodge",
+  "name": "Charger",
+  "name_ja": "チャージャー",
+  "version": "米国・2024年型 Charger Daytona Scat Pack／電動2ドア",
+  "intro": "幅の広いマッスルカーの姿を受け継ぐ電動モデル。エンジン車のSIXPACKもあるため、ここではDaytonaを区別して扱う。",
+  "power": "電動モーター／四輪駆動",
+  "engine": "該当なし（電気自動車）",
+  "size": "5,248 × 2,027 × 1,499 mm（米国正規販売店の車体寸法）",
+  "price": "73,190米ドルから（米国・2024年型の発売時MSRP）。輸送費1,995米ドルは別。発表資料で税区分は未確認。",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "ステランティス｜2024年型の米国発売時価格・写真",
+      "https://www.prnewswire.com/news-releases/dodge-brand-announces-official-pricing-for-all-new-2024-dodge-charger-daytona-302216832.html"
+    ],
+    [
+      "米国正規販売店Huffines｜同年式・グレードの主要諸元",
+      "https://www.huffineschryslerjeepdodgeramplano.com/used/Dodge/2024-Dodge-Charger-Daytona-e95f71cfac1808c3e00bf2d9a355df5d.htm"
+    ]
+  ],
+  "gallery": "https://www.prnewswire.com/news-releases/dodge-brand-announces-official-pricing-for-all-new-2024-dodge-charger-daytona-302216832.html",
+  "photos": [
+    {
+      "file": "commons-20-0-5.webp",
+      "width": 960,
+      "height": 540,
+      "alt": "2024年型Scat Packの左後方。赤い車体を横切るテールランプ。",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Dodge_Charger_Daytona_Scat_Pack_in_Redeye,_rear_left,_2026-08-30.jpg",
+      "credit": "Elise240SX",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "2024 Dodge Charger Daytona Scat Pack in Redeye, rear left, 2026-08-30"
+    },
+    {
+      "file": "commons-20-0-7.webp",
+      "width": 960,
+      "height": 494,
+      "alt": "同車の左前方。低いノーズと2ドアの輪郭。",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Dodge_Charger_Daytona_Scat_Pack_in_Redeye,_front_left,_2026-08-30.jpg",
+      "credit": "Elise240SX",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "2024 Dodge Charger Daytona Scat Pack in Redeye, front left, 2026-08-30"
+    }
+  ]
+}

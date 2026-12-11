@@ -1,0 +1,41 @@
+{
+  "id": 16,
+  "brand_id": "ford",
+  "brand": "フォード",
+  "brand_en": "Ford",
+  "name": "F-150 Raptor",
+  "name_ja": "F-150 ラプター",
+  "version": "米国・2026年型 Raptor／SuperCrew・5.5フィート荷台・35インチタイヤ",
+  "intro": "フルサイズの荷台とオフロード用の長いサスペンションストロークを持つ。標準Raptorは高出力V6を搭載する。",
+  "power": "V6ツインターボ／4WD",
+  "engine": "3.5 L",
+  "size": "232.3 × 96.0 × 79.5 インチ（ミラー含む幅、空車時キャブ高）",
+  "price": "79,005 USDから（米国MSRP、税・諸費用別）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "ford.com　車両紹介・発表資料",
+      "https://www.ford.com/trucks/f150/2026/models/raptor/?gnav=header-performance-moddetails"
+    ],
+    [
+      "フォード｜2026 F-150 技術諸元・6ページ",
+      "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Ford_F150_Specs.pdf"
+    ]
+  ],
+  "gallery": "https://www.ford.com/trucks/f150/2026/models/raptor/?gnav=header-performance-moddetails",
+  "photos": [
+    {
+      "file": "commons-16-0-10.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "白い2024年型F-150ラプターを前方から見る。2026年型との装備差と撮影車のタイヤ径は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:24_Ford_F-150_Raptor.jpg",
+      "credit": "HJUdall",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "license": "CC0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "24 Ford F-150 Raptor",
+      "view": "外観"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": 27,
+  "brand_id": "toyota",
+  "brand": "トヨタ",
+  "brand_en": "Toyota",
+  "name": "Alphard",
+  "name_ja": "アルファード",
+  "version": "日本・2023 Executive Lounge ハイブリッド E-Four／型式 6AA-AAHH45W",
+  "intro": "2列目に独立したラウンジシートを置く3列ミニバン。外側の幅を抑えながら、乗降口と室内通路を広く取った。",
+  "power": "直4ハイブリッド／電気式4WD",
+  "engine": "2,487 cc",
+  "size": "4,995 × 1,850 × 1,935 mm",
+  "price": "8,720,000円（日本・2023年発売時税込）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "global.toyota　車両紹介・発表資料",
+      "https://global.toyota/jp/newsroom/toyota/39287263.html"
+    ],
+    [
+      "toyota.jp　仕様・価格の資料",
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-ALPHARD_HYBRID/202306/10149487/"
+    ]
+  ],
+  "gallery": "https://global.toyota/jp/newsroom/toyota/39287263.html",
+  "photos": [
+    {
+      "file": "atlas-27-8.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "左前方から見たグリルと車体。Executive Lounge（ハイブリッド・E-Four）（プレシャスレオブロンド）＜オプション装着車＞",
+      "source": "https://global.toyota/pages/news/images/2023/06/21/1330/20230621_01_01_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Executive Lounge（ハイブリッド・E-Four）（プレシャスレオブロンド）＜オプション装着車＞"
+    },
+    {
+      "file": "atlas-27-9.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "後方から見たテールゲートと側面。Executive Lounge（ハイブリッド・E-Four）（プレシャスレオブロンド）＜オプション装着車＞",
+      "source": "https://global.toyota/pages/news/images/2023/06/21/1330/20230621_01_02_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Executive Lounge（ハイブリッド・E-Four）（プレシャスレオブロンド）＜オプション装着車＞"
+    },
+    {
+      "file": "atlas-27-10.webp",
+      "width": 960,
+      "height": 540,
+      "alt": "ブラックの前席とインストルメントパネル。Executive Lounge（ハイブリッド・E-Four）（内装色 ： ブラック）",
+      "source": "https://global.toyota/pages/news/images/2023/06/21/1330/20230621_01_03_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "Executive Lounge（ハイブリッド・E-Four）（内装色 ： ブラック）"
+    },
+    {
+      "file": "atlas-27-12.webp",
+      "width": 960,
+      "height": 540,
+      "alt": "ニュートラルベージュの前席とインストルメントパネル。Executive Lounge（ハイブリッド・E-Four）（内装色 ： ニュートラルベージュ）",
+      "source": "https://global.toyota/pages/news/images/2023/06/21/1330/20230621_01_05_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "Executive Lounge（ハイブリッド・E-Four）（内装色 ： ニュートラルベージュ）"
+    }
+  ]
+}

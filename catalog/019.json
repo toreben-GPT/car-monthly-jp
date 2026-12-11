@@ -1,0 +1,27 @@
+{
+  "id": 19,
+  "brand_id": "jeep",
+  "brand": "ジープ",
+  "brand_en": "Jeep",
+  "name": "Wrangler",
+  "name_ja": "ラングラー",
+  "version": "日本・2026年9月発売 Rubicon 2-Door Final Edition（モデル年は未確認）",
+  "intro": "短い2ドアボディの本格オフローダー。4ドアより短いホイールベースは、起伏をまたぐときに腹下を守る。",
+  "power": "直4ガソリンターボ／4WD",
+  "engine": "1,995 cc",
+  "size": "4,320 × 1,930 × 1,840 mm",
+  "price": "8,990,000円（日本・税込、140台限定）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "stellantis.jp　車両紹介・発表資料",
+      "https://www.stellantis.jp/news/20260910_jeep_wrangler_rubicon_2-door_final_edition?hs_amp=true"
+    ],
+    [
+      "ジープ ジャパン｜限定車の主要諸元・装備（PDF）",
+      "https://www.jeep-japan.com/content/dam/cross-regional/apac/jeep/ja_jp/special-models/jeep_2026_wrangler_rubicon/webspec_2dr-Rubicon_260910_v2.pdf"
+    ]
+  ],
+  "gallery": "https://www.stellantis.jp/news/20260910_jeep_wrangler_rubicon_2-door_final_edition?hs_amp=true",
+  "photos": []
+}

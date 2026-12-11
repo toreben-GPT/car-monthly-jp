@@ -1,0 +1,80 @@
+{
+  "id": 25,
+  "brand_id": "lexus",
+  "brand": "レクサス",
+  "brand_en": "Lexus",
+  "name": "LC",
+  "name_ja": "LC（エルシー）",
+  "version": "日本・2017 LC500 S package／型式 DBA-URZ100",
+  "intro": "低いボンネットと大きく張り出した後輪まわりが特徴の2ドアクーペ。S packageでは自然吸気V8の回転を10段のギアで使い分ける。",
+  "power": "自然吸気V8／10速AT・後輪駆動",
+  "engine": "4,968 cc",
+  "size": "4,770 × 1,920 × 1,345 mm",
+  "price": "14,000,000円（日本・2017年発売時税込）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "global.toyota　車両紹介・発表資料",
+      "https://global.toyota/jp/newsroom/lexus/28596661.html"
+    ],
+    [
+      "toyota.jp　仕様・価格の資料",
+      "https://toyota.jp/ucar/catalog/brand-LEXUS/car-LC/201704/10109790/"
+    ]
+  ],
+  "gallery": "https://global.toyota/jp/newsroom/lexus/28596661.html",
+  "photos": [
+    {
+      "file": "atlas-25-1.webp",
+      "width": 537,
+      "height": 720,
+      "alt": "斜め上から見たボンネットとヘッドランプ。LC500“S package”（ラディアントレッドコントラストレイヤリング）＜オプション装着車＞",
+      "source": "https://global.toyota/pages/news/images/2017/03/16/1330/lcj1703_001_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "LC500“S package”（ラディアントレッドコントラストレイヤリング）＜オプション装着車＞"
+    },
+    {
+      "file": "atlas-25-2.webp",
+      "width": 960,
+      "height": 607,
+      "alt": "横から見たクーペのルーフライン。LC500“S package”（ラディアントレッドコントラストレイヤリング）＜オプション装着車＞",
+      "source": "https://global.toyota/pages/news/images/2017/03/16/1330/lcj1703_002_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "LC500“S package”（ラディアントレッドコントラストレイヤリング）＜オプション装着車＞"
+    },
+    {
+      "file": "atlas-25-31.webp",
+      "width": 785,
+      "height": 720,
+      "alt": "ステアリングと運転席。LC500“S package”（インテリアカラー ： オーカー）＜オプション装着車＞",
+      "source": "https://global.toyota/pages/news/images/2017/03/16/1330/lcj1703_033_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "LC500“S package”（インテリアカラー ： オーカー）＜オプション装着車＞"
+    },
+    {
+      "file": "atlas-25-33.webp",
+      "width": 549,
+      "height": 720,
+      "alt": "上から見た前席と後席。LC500“S package”（インテリアカラー ： オーカー）＜オプション装着車＞",
+      "source": "https://global.toyota/pages/news/images/2017/03/16/1330/lcj1703_035_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "LC500“S package”（インテリアカラー ： オーカー）＜オプション装着車＞"
+    }
+  ]
+}

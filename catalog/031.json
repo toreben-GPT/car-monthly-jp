@@ -1,0 +1,93 @@
+{
+  "id": 31,
+  "brand_id": "ferrari",
+  "brand": "フェラーリ",
+  "brand_en": "Ferrari",
+  "name": "Purosangue",
+  "name_ja": "プロサングエ（プーロサングエ）",
+  "version": "グローバル・2022年発表／標準モデル",
+  "intro": "フェラーリが初めて4枚のドアを備えた量産モデル。後ろのドアは後方へ開き、独立した4つの席に乗り込める。",
+  "power": "自然吸気V12／四輪駆動",
+  "engine": "6,496 cc",
+  "size": "4,973 × 2,028 × 1,589 mm",
+  "price": "日本の税込基本価格は未確認。参考：米国2024年型の個別装備車の新車時MSRPは570,177米ドル（税区分は未確認）。",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "ferrari.com　車両紹介・発表資料",
+      "https://www.ferrari.com/en-EN/auto/ferrari-purosangue"
+    ],
+    [
+      "フェラーリ・オブ・シアトル｜個別装備車の新車時MSRP",
+      "https://www.ferrariofseattle.com/used-Seattle-2024-Ferrari-Purosangue-Base-ZSG06VTAXR0311305"
+    ]
+  ],
+  "gallery": "https://www.ferrari.com/en-EN/auto/ferrari-purosangue",
+  "photos": [
+    {
+      "file": "commons-31-0-1.webp",
+      "width": 960,
+      "height": 536,
+      "alt": "グレーの車体を斜め前から見る。撮影車の年式・注文装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Ferrari_Purosangue_IMG_9554.jpg",
+      "credit": "Alexander-93",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Ferrari Purosangue IMG 9554"
+    },
+    {
+      "file": "commons-31-0-2.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "2025年チューリヒ展示車のフロント。撮影車の年式・注文装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Ferrari_Purosangue,_Auto_2025,_Zurich_(20251029-P1074508).jpg",
+      "credit": "Matti Blume",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Ferrari Purosangue, Auto 2025, Zurich (20251029-P1074508)"
+    },
+    {
+      "file": "commons-31-0-3.webp",
+      "width": 960,
+      "height": 642,
+      "alt": "後方から見た車体とテールランプ。撮影車の年式・注文装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Ferrari_Purosangue_DSC_7003.jpg",
+      "credit": "Alexander Migl",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Ferrari Purosangue DSC 7003"
+    },
+    {
+      "file": "commons-231-0-1.webp",
+      "width": 960,
+      "height": 642,
+      "alt": "2025年チューリヒ展示車のダッシュボード。撮影車の年式・注文装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Ferrari_Purosangue_Auto_Zuerich_2025_DSC_3651.jpg",
+      "credit": "Alexander Migl",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "Ferrari Purosangue Auto Zuerich 2025 DSC 3651",
+      "view": "内装"
+    },
+    {
+      "file": "commons-231-0-2.webp",
+      "width": 960,
+      "height": 642,
+      "alt": "同展示車の運転席とセンターコンソール。撮影車の年式・注文装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Ferrari_Purosangue_Auto_Zuerich_2025_DSC_3649.jpg",
+      "credit": "Alexander Migl",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "Ferrari Purosangue Auto Zuerich 2025 DSC 3649",
+      "view": "内装"
+    }
+  ]
+}

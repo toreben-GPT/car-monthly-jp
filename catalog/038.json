@@ -1,0 +1,58 @@
+{
+  "id": 38,
+  "brand_id": "maserati",
+  "brand": "マセラティ",
+  "brand_en": "Maserati",
+  "name": "GranTurismo",
+  "name_ja": "グラントゥーリズモ",
+  "version": "日本・第2世代 GranTurismo Trofeo クーペ／2024年春掲載仕様。価格の適用モデル年は未確認",
+  "intro": "長いボンネットと後方へ落ちるルーフを持つ4座GT。トロフェオは電動モデルのフォルゴレと異なり、ネットゥーノV6を積む。",
+  "power": "V6ツインターボ／四輪駆動",
+  "engine": "3.0 L",
+  "size": "4,975 × 1,957 × 1,392 mm（メーカー国際仕様、ミラー除く）",
+  "price": "29,980,000円から（日本・2024年春のメーカー掲載価格）。この価格欄では税区分を特定できず。",
+  "checked": "2026-12-11",
+  "sources": [
+    [
+      "maserati.com　車両紹介・発表資料",
+      "https://www.maserati.com/jp/ja/news/maserati-design-talks-202405"
+    ],
+    [
+      "maserati.com　仕様・価格の資料",
+      "https://www.maserati.com/global/en/models/granturismo"
+    ],
+    [
+      "マセラティ ジャパン｜2024年春の国内モデル別価格",
+      "https://www.maserati.com/jp/ja/news/granturismo-debut-odw-april-2024"
+    ]
+  ],
+  "gallery": "https://www.maserati.com/jp/ja/models/granturismo/granturismo-trofeo",
+  "photos": [
+    {
+      "file": "commons-38-0-1.webp",
+      "width": 960,
+      "height": 482,
+      "alt": "トロフェオのフロントと側面。撮影車のモデル年と個別装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Maserati_GranTurismo_Trofeo_1X7A0828.jpg",
+      "credit": "Alexander-93",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Maserati GranTurismo Trofeo 1X7A0828"
+    },
+    {
+      "file": "commons-38-0-2.webp",
+      "width": 960,
+      "height": 491,
+      "alt": "トロフェオの後方斜めから見たテールランプ。撮影車のモデル年と個別装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Maserati_GranTurismo_Trofeo_1X7A0827.jpg",
+      "credit": "Alexander-93",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Maserati GranTurismo Trofeo 1X7A0827"
+    }
+  ]
+}

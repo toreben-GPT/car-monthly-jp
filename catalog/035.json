@@ -1,0 +1,54 @@
+{
+  "id": 35,
+  "brand_id": "porsche",
+  "brand": "ポルシェ",
+  "brand_en": "Porsche",
+  "name": "Taycan",
+  "name_ja": "タイカン",
+  "version": "日本・2024年発表の改良型 Taycan GTS スポーツセダン",
+  "intro": "前後にモーターを積む電動スポーツセダン。低いルーフラインの下に後席と独立したトランクを備える。",
+  "power": "前後電動モーター／四輪駆動",
+  "engine": "該当なし（電気自動車）",
+  "size": "4,965 × 1,965 × 1,380 mm",
+  "price": "19,990,000円から（日本・税込、確認日時点）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "ポルシェジャパン・タイカン GTS 主要諸元",
+      "https://www.porsche.com/japan/jp/models/taycan/taycan-models/taycan-gts/"
+    ],
+    [
+      "models.porsche.com　仕様・価格の資料",
+      "https://models.porsche.com/ja-JP/model-start/taycan"
+    ]
+  ],
+  "gallery": "https://www.porsche.com/japan/jp/models/taycan/taycan-models/taycan-gts/",
+  "photos": [
+    {
+      "file": "commons-35-0-1.webp",
+      "width": 960,
+      "height": 492,
+      "alt": "IAA 2025展示の改良型GTS（海外仕様）。赤い車体を前方から見る。",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_GTS_IAA_2025_DSC_1988.jpg",
+      "credit": "Alexander-93",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "2024 Porsche Taycan GTS IAA 2025 DSC 1988",
+      "view": "外観"
+    },
+    {
+      "file": "commons-35-0-11.webp",
+      "width": 960,
+      "height": 534,
+      "alt": "IAA 2025展示の改良型GTS（海外仕様）。リアと側面。",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_GTS_IAA_2025_DSC_1979.jpg",
+      "credit": "Alexander-93",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "2024 Porsche Taycan GTS IAA 2025 DSC 1979",
+      "view": "外観"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 6,
+  "brand_id": "bentley",
+  "brand": "ベントレー",
+  "brand_en": "Bentley",
+  "name": "Continental GT",
+  "name_ja": "コンチネンタルGT",
+  "version": "2024年発表の第4世代／Speed（寸法はメーカー国際仕様）",
+  "intro": "大きなボンネットと短いリヤデッキを持つ2ドアGT。第4世代のSpeedは、長距離向けクーペに外部充電できるV8を載せた。",
+  "power": "4.0 L V8ツインターボ＋電動モーター／プラグインハイブリッド",
+  "engine": "3,996 cc",
+  "size": "4,895 × 2,187 × 1,397 mm（メーカー公表のGT寸法、ミラー込み）",
+  "price": "41,750,000円（日本・第4世代Speedの車両本体価格、消費税込）。国内メーカー価格表の掲載額。適用モデル年・改定日は未確認。オプション・登録諸費用は別。",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "ベントレー｜対象グレードの仕様・寸法・写真",
+      "https://www.bentleymotors.com/en/models/continental-gt/continental-gt-speed.html"
+    ],
+    [
+      "ベントレー モーターズ ジャパン｜モデル別の税込車両本体価格",
+      "https://www.bentleymotors.jp/models/modelslist.html/1000"
+    ]
+  ],
+  "gallery": "https://www.bentleymotors.com/en/models/continental-gt/continental-gt-speed.html",
+  "photos": [
+    {
+      "file": "commons-206-0-1.webp",
+      "width": 960,
+      "height": 636,
+      "alt": "海外撮影の2025年型GT Speed。左前方から見たキングフィッシャー色のクーペ。日本仕様との装備差は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Bentley_Continental_GT_Speed_Coup%C3%A9_in_Kingfisher,_front_left.jpg",
+      "credit": "Mr.choppers",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "2025 Bentley Continental GT Speed Coupé in Kingfisher, front left"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": 33,
+  "brand_id": "lamborghini",
+  "brand": "ランボルギーニ",
+  "brand_en": "Lamborghini",
+  "name": "Revuelto",
+  "name_ja": "レヴエルト",
+  "version": "グローバル・2023年発表／標準クーペ",
+  "intro": "車体中央の自然吸気V12と3基のモーターを使う2人乗り。前輪の左右それぞれを電動モーターで駆動する。",
+  "power": "V12プラグインハイブリッド／4WD",
+  "engine": "6,498.5 cc",
+  "size": "4,947 × 2,033 × 1,160 mm（ミラー除く）",
+  "price": "米国2025年型の個別装備車のMSRPは678,958米ドル（正規販売店掲載、税・登録費別）。日本の税込基本価格は未確認。",
+  "checked": "2026-12-11",
+  "sources": [
+    [
+      "lamborghini.com　車両紹介・発表資料",
+      "https://www.lamborghini.com/en-en/models/revuelto-models/revuelto"
+    ],
+    [
+      "lamborghini.com　仕様・価格の資料",
+      "https://www.lamborghini.com/original/DAM/lamborghini/facelift_2019/model_detail/revuelto/brochure/LB744_REVUELTO_DIGITAL_BROCHURE_ENG_0.pdf"
+    ],
+    [
+      "ランボルギーニ・ミネアポリス｜個別装備車の新車時MSRP",
+      "https://www.lamborghiniminneapolis.com/inventory/used-2025-lamborghini-revuelto-awd-2d-coupe-zhwuc1zm6sla02299/"
+    ]
+  ],
+  "gallery": "https://www.lamborghini.com/en-en/models/revuelto-models/revuelto",
+  "photos": [
+    {
+      "file": "commons-33-0-1.webp",
+      "width": 960,
+      "height": 496,
+      "alt": "海外撮影車。後方から見たエンジンカバーと排気口。撮影車の注文装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_DSC_6987.jpg",
+      "credit": "Alexander Migl",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Lamborghini Revuelto DSC 6987"
+    },
+    {
+      "file": "commons-33-0-2.webp",
+      "width": 960,
+      "height": 520,
+      "alt": "2023年チューリヒ展示車のリア。撮影車の注文装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_Auto_Zuerich_2023_1X7A1103.jpg",
+      "credit": "Alexander-93",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Lamborghini Revuelto Auto Zuerich 2023 1X7A1103"
+    },
+    {
+      "file": "commons-33-0-7.webp",
+      "width": 960,
+      "height": 577,
+      "alt": "同展示車のフロントと側面。撮影車の注文装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_Auto_Zuerich_2023_1X7A1101.jpg",
+      "credit": "Alexander-93",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Lamborghini Revuelto Auto Zuerich 2023 1X7A1101"
+    }
+  ]
+}

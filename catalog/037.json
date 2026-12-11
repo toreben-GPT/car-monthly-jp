@@ -1,0 +1,67 @@
+{
+  "id": 37,
+  "brand_id": "aston-martin",
+  "brand": "アストンマーティン",
+  "brand_en": "Aston Martin",
+  "name": "Vanquish",
+  "name_ja": "ヴァンキッシュ",
+  "version": "日本・第3世代 Vanquish クーペ／2024年発表世代",
+  "intro": "V12を長いボンネットに収める2座のGT。後席のスペースを持たず、後ろ姿を幅広く水平にまとめた。",
+  "power": "V12ツインターボ／後輪駆動",
+  "engine": "5,204 cc",
+  "size": "4,850 × 1,980 × 1,290 mm（日本販売店の表記）",
+  "price": "52,900,000円（日本正規販売店の車両本体価格。税区分は当該表示で未確認）。掲載価格の適用モデル年は未確認。",
+  "checked": "2026-12-11",
+  "sources": [
+    [
+      "sky-g.org　車両紹介・発表資料",
+      "https://www.sky-g.org/astonmartin/model/vanquish-coupe/?post_id=150"
+    ],
+    [
+      "astonmartin.com　仕様・価格の資料",
+      "https://www.astonmartin.com/en/models/vanquish"
+    ]
+  ],
+  "gallery": "https://www.sky-g.org/astonmartin/model/vanquish-coupe/?post_id=150",
+  "photos": [
+    {
+      "file": "commons-237-0-4.webp",
+      "width": 960,
+      "height": 540,
+      "alt": "関西のジャパンモビリティショー2025で展示された第3世代クーペ。撮影車の注文装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Aston_Martin_Vanquish_(3rd_gen)_at_Japan_Mobility_Show_Kansai_2025.jpg",
+      "credit": "Aos.1905",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "Aston Martin Vanquish (3rd gen) at Japan Mobility Show Kansai 2025",
+      "view": "外観"
+    },
+    {
+      "file": "commons-237-0-3.webp",
+      "width": 960,
+      "height": 655,
+      "alt": "同展示車のリア。撮影車の注文装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Aston_Martin_Vanquish_(3rd_gen,_rear_view)_at_Japan_Mobility_Show_Kansai_2025.jpg",
+      "credit": "Aos.1905",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "Aston Martin Vanquish (3rd gen, rear view) at Japan Mobility Show Kansai 2025",
+      "view": "外観"
+    },
+    {
+      "file": "commons-37-1-1.webp",
+      "width": 960,
+      "height": 540,
+      "alt": "同展示車の運転席とセンターコンソール。撮影車の注文装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Aston_Martin_Vanquish_(3rd_gen)_at_Japan_Mobility_Show_Kansai_2025.jpg",
+      "credit": "Aos.1905",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "Interior of Aston Martin Vanquish (3rd gen) at Japan Mobility Show Kansai 2025"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": 9,
+  "brand_id": "mercedes-maybach",
+  "brand": "メルセデス・マイバッハ",
+  "brand_en": "Mercedes-Maybach",
+  "name": "GLS",
+  "name_ja": "GLS",
+  "version": "日本・GLS 600（ISG）MP202602（国内モデル識別コード。モデル年は別途未確認）",
+  "intro": "大きなSUVの高さを生かし、後席に乗り込むときにはランニングボードが迎える。室内には後席中心の装備が並ぶ。",
+  "power": "V8ガソリン＋ISG",
+  "engine": "4.0 L",
+  "size": "5,210 × 2,030 × 1,840 mm",
+  "price": "32,600,000円（日本・税込）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "mercedes-benz.co.jp　車両紹介・発表資料",
+      "https://www.mercedes-benz.co.jp/passengercars/models/suv/gls-maybach/overview.html"
+    ],
+    [
+      "mercedes-benz.co.jp　仕様・価格の資料",
+      "https://www.mercedes-benz.co.jp/passengercars/cars-guide/price-list.html"
+    ]
+  ],
+  "gallery": "https://www.mercedes-benz.co.jp/passengercars/models/suv/gls-maybach/overview.html",
+  "photos": [
+    {
+      "file": "commons-9-0-1.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "X167改良型GLS 600。特別色の車体を前方から見る。撮影車のモデル年と掲載仕様との装備差は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Maybach_X167_FL_GLS_600_MANUFAKTUR_Cote_d%27Azur_Light_Blue_(3).jpg",
+      "credit": "Damian B Oh",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Mercedes-Maybach X167 FL GLS 600 MANUFAKTUR Cote d'Azur Light Blue (3)"
+    },
+    {
+      "file": "commons-9-0-2.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "同色のGLS 600を後方から見る。撮影車のモデル年と掲載仕様との装備差は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Maybach_X167_FL_GLS_600_MANUFAKTUR_Cote_d%27Azur_Light_Blue_(7).jpg",
+      "credit": "Damian B Oh",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Mercedes-Maybach X167 FL GLS 600 MANUFAKTUR Cote d'Azur Light Blue (7)"
+    },
+    {
+      "file": "commons-209-0-1.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "X167型GLS 600の後席。明るい色のシートとセンターコンソール。撮影車のモデル年と掲載仕様との装備差は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Teh_interior_of_Mercedes-Maybach_GLS_600_(X167).jpg",
+      "credit": "Tokumeigakarinoaoshima",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "license": "CC0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "Teh interior of Mercedes-Maybach GLS 600 (X167)",
+      "view": "内装"
+    },
+    {
+      "file": "commons-209-0-2.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "X167型GLS 600の運転席とダッシュボード。撮影車のモデル年と掲載仕様との装備差は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Maybach_GLS_600_(X167)_interior.jpg",
+      "credit": "Tokumeigakarinoaoshima",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "license": "CC0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "Mercedes-Maybach GLS 600 (X167) interior",
+      "view": "内装"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": 34,
+  "brand_id": "porsche",
+  "brand": "ポルシェ",
+  "brand_en": "Porsche",
+  "name": "911",
+  "name_ja": "911 カレラ",
+  "version": "日本・2024年発表の992後期型／911 Carrera クーペ",
+  "intro": "エンジンを後輪より後ろに置くスポーツカー。カレラはシリーズの基本形で、ターボ過給の水平対向6気筒を搭載する。",
+  "power": "水平対向6気筒ツインターボ／後輪駆動",
+  "engine": "3.0 L",
+  "size": "4,545 × 1,850 × 1,300 mm（装備で車高差あり）",
+  "price": "18,840,000円から（日本・税込）。掲載価格の適用モデル年は未確認。",
+  "checked": "2026-12-11",
+  "sources": [
+    [
+      "porsche.com　車両紹介・発表資料",
+      "https://www.porsche.com/japan/jp/models/911/carrera-models/911-carrera/"
+    ]
+  ],
+  "gallery": "https://www.porsche.com/japan/jp/models/911/carrera-models/911-carrera/",
+  "photos": [
+    {
+      "file": "commons-134-0-10.webp",
+      "width": 960,
+      "height": 595,
+      "alt": "海外撮影の2025年型カレラ。正面斜めから見たフロント。撮影車の注文装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_(992.2,_2025)_(54872705538).jpg",
+      "credit": "Charles from Port Chester, New York",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "license": "CC0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "Porsche 911 Carrera (992.2, 2025) (54872705538)",
+      "view": "外観"
+    },
+    {
+      "file": "commons-134-0-6.webp",
+      "width": 960,
+      "height": 620,
+      "alt": "同車の後方斜めから見たリアと側面。撮影車の注文装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_(992.2,_2025)_(54872469641).jpg",
+      "credit": "Charles from Port Chester, New York",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "license": "CC0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "Porsche 911 Carrera (992.2, 2025) (54872469641)",
+      "view": "外観"
+    }
+  ]
+}

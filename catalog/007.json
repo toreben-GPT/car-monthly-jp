@@ -1,0 +1,41 @@
+{
+  "id": 7,
+  "brand_id": "bentley",
+  "brand": "ベントレー",
+  "brand_en": "Bentley",
+  "name": "Bentayga",
+  "name_ja": "ベンテイガ",
+  "version": "標準ホイールベース・ベンテイガ V8（メーカー国際仕様の寸法／日本の価格）",
+  "intro": "高い着座位置とベントレーの長距離性能を組み合わせたSUV。V8仕様の数値を取り上げる。",
+  "power": "V8ツインターボ",
+  "engine": "3,996 cc",
+  "size": "5,125 × 2,222 × 1,728 mm（標準V8・ミラー込み）",
+  "price": "27,130,000円（日本・標準V8、国内メーカー掲載の税込車両本体価格。適用モデル年は未確認）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "bentleymotors.com　車両紹介・発表資料",
+      "https://www.bentleymotors.com/en/models/bentayga/bentayga.html"
+    ],
+    [
+      "ベントレー モーターズ ジャパン｜国内モデル別税込価格",
+      "https://www.bentleymotors.jp/models/modelslist.html/1000"
+    ]
+  ],
+  "gallery": "https://www.bentleymotors.com/en/models/bentayga/bentayga.html",
+  "photos": [
+    {
+      "file": "commons-7-0-12.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "改良型ベンテイガV8。白い車体と後部の楕円形テールランプ。撮影車のモデル年と掲載仕様との装備差は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Bentley_Bentayga_V8_FL_Arctica_(15).jpg",
+      "credit": "Damian B Oh",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Bentley Bentayga V8 FL Arctica (15)"
+    }
+  ]
+}

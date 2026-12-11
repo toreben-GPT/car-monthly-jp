@@ -1,0 +1,31 @@
+{
+  "id": 3,
+  "brand_id": "rolls-royce",
+  "brand": "ロールス・ロイス",
+  "brand_en": "Rolls-Royce",
+  "name": "Cullinan",
+  "name_ja": "カリナン",
+  "version": "日本・2024年世界発表のCullinan Series II 標準仕様",
+  "intro": "ブランド初のSUV。上下に開くテールゲートと高い着座位置を備え、舗装路の外でも水平な乗り心地を保つことを狙った。",
+  "power": "ガソリンV12ツインターボ／四輪駆動",
+  "engine": "6.75 L",
+  "size": "5,355 × 2,000 × 1,835 mm（国土交通省申請値）",
+  "price": "日本の税込価格は一次資料で未確認。参考：米国2027年型は429,600米ドルから（現地正規販売店掲載額、税・諸費用の扱いは未確認）。",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "ロールス・ロイス・モーター・カーズ広島｜日本標準車の寸法・車両写真",
+      "https://rolls-roycemotorcars-balcom.com/lineup/cullinan-series-ii/"
+    ],
+    [
+      "ロールス・ロイス｜シリーズII発表資料",
+      "https://newsroom.rolls-roycemotorcars.com/rolls-royce-presents-cullinan-series-ii-a-bold-evolution-of-the-worlds-pre-eminent-super-luxury-suv/"
+    ],
+    [
+      "ロールス・ロイス・モーター・カーズ・パラマス｜米国新車価格",
+      "https://www.rollsroycemotorcarsparamus.com/showroom/index.htm"
+    ]
+  ],
+  "gallery": "https://rolls-roycemotorcars-balcom.com/lineup/cullinan-series-ii/",
+  "photos": []
+}

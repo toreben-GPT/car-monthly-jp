@@ -1,0 +1,80 @@
+{
+  "id": 28,
+  "brand_id": "toyota",
+  "brand": "トヨタ",
+  "brand_en": "Toyota",
+  "name": "Land Cruiser 300",
+  "name_ja": "ランドクルーザー300",
+  "version": "日本・2021 ZX ガソリン／7人乗り",
+  "intro": "ラダーフレームを引き継いで車体を刷新した300シリーズ。ZXのガソリン車は3列シートと10速ATを備える。",
+  "power": "V6ツインターボ／10速AT・4WD",
+  "engine": "3,444 cc",
+  "size": "4,985 × 1,980 × 1,925 mm",
+  "price": "7,300,000円（日本・2021年発売時税込）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "global.toyota　車両紹介・発表資料",
+      "https://global.toyota/jp/newsroom/toyota/35758385.html"
+    ],
+    [
+      "toyota.jp　仕様・価格の資料",
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-LAND_CRUISER/202108/10139662/"
+    ]
+  ],
+  "gallery": "https://global.toyota/jp/newsroom/toyota/35758385.html",
+  "photos": [
+    {
+      "file": "atlas-28-3.webp",
+      "width": 645,
+      "height": 720,
+      "alt": "雪道を走るZX。ZX（ガソリン車）（プレシャスホワイトパール）＜オプション装着車＞",
+      "source": "https://global.toyota/pages/news/images/2021/08/02/1330/20210802_01_03_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "ZX（ガソリン車）（プレシャスホワイトパール）＜オプション装着車＞"
+    },
+    {
+      "file": "atlas-28-4.webp",
+      "width": 960,
+      "height": 601,
+      "alt": "前方から見たグリルと車体。ZX（ガソリン車）（プレシャスホワイトパール）＜オプション装着車＞",
+      "source": "https://global.toyota/pages/news/images/2021/08/02/1330/20210802_01_04_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "ZX（ガソリン車）（プレシャスホワイトパール）＜オプション装着車＞"
+    },
+    {
+      "file": "atlas-28-7.webp",
+      "width": 960,
+      "height": 315,
+      "alt": "運転席とセンターコンソール。ZX（ガソリン車）（内装色 ： ニュートラルベージュ）＜オプション装着車＞",
+      "source": "https://global.toyota/pages/news/images/2021/08/02/1330/20210802_01_07_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "ZX（ガソリン車）（内装色 ： ニュートラルベージュ）＜オプション装着車＞"
+    },
+    {
+      "file": "atlas-28-8.webp",
+      "width": 960,
+      "height": 333,
+      "alt": "ニュートラルベージュのシート配置。ZX（ガソリン車）（内装色 ： ニュートラルベージュ）＜オプション装着車＞",
+      "source": "https://global.toyota/pages/news/images/2021/08/02/1330/20210802_01_08_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "ZX（ガソリン車）（内装色 ： ニュートラルベージュ）＜オプション装着車＞"
+    }
+  ]
+}

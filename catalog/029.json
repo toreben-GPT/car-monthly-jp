@@ -1,0 +1,93 @@
+{
+  "id": 29,
+  "brand_id": "toyota",
+  "brand": "トヨタ",
+  "brand_en": "Toyota",
+  "name": "Land Cruiser FJ",
+  "name_ja": "ランドクルーザーFJ",
+  "version": "日本・2026年5月 VX／改良前",
+  "intro": "短いホイールベースと角を切り落としたようなバンパーで、小回りの利くランクルを目指した。月刊誌では翌年の改良予定も紹介している。",
+  "power": "直4ガソリン／6速AT・パートタイム4WD",
+  "engine": "2,693 cc",
+  "size": "4,575 × 1,855 × 1,960 mm",
+  "price": "4,500,100円（日本・2026年5月発売時税込）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "global.toyota　車両紹介・発表資料",
+      "https://global.toyota/jp/newsroom/toyota/44331089.html"
+    ],
+    [
+      "toyota.jp　仕様・価格の資料",
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-LAND_CRUISER_FJ/202605/10163275/"
+    ]
+  ],
+  "gallery": "https://global.toyota/jp/newsroom/toyota/44331089.html",
+  "photos": [
+    {
+      "file": "atlas-29-0.webp",
+      "width": 960,
+      "height": 540,
+      "alt": "岩場で見るVX。VX（スモーキーブルー）",
+      "source": "https://global.toyota/pages/news/images/2026/05/14/1330/20260514_01_01_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "VX（スモーキーブルー）"
+    },
+    {
+      "file": "atlas-29-1.webp",
+      "width": 960,
+      "height": 540,
+      "alt": "林間を走るVX。VX（スモーキーブルー）",
+      "source": "https://global.toyota/pages/news/images/2026/05/14/1330/20260514_01_02_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "VX（スモーキーブルー）"
+    },
+    {
+      "file": "atlas-29-13.webp",
+      "width": 960,
+      "height": 540,
+      "alt": "後方から見る荷室と分割式リヤシート。6:4分割可倒式リヤシート（前後スライド・リクライニング＆バックボード付）",
+      "source": "https://global.toyota/pages/news/images/2026/05/14/1330/20260514_01_14_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "6:4分割可倒式リヤシート（前後スライド・リクライニング＆バックボード付）"
+    },
+    {
+      "file": "atlas-29-15.webp",
+      "width": 960,
+      "height": 540,
+      "alt": "右ハンドルの運転席。VX（内装色 ： ブラック）",
+      "source": "https://global.toyota/pages/news/images/2026/05/14/1330/20260514_01_16_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "VX（内装色 ： ブラック）"
+    },
+    {
+      "file": "atlas-29-16.webp",
+      "width": 960,
+      "height": 540,
+      "alt": "ブラックの後席。VX（内装色 ： ブラック）",
+      "source": "https://global.toyota/pages/news/images/2026/05/14/1330/20260514_01_17_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "VX（内装色 ： ブラック）"
+    }
+  ]
+}

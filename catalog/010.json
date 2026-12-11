@@ -1,0 +1,23 @@
+{
+  "id": 10,
+  "brand_id": "land-rover",
+  "brand": "ランドローバー",
+  "brand_en": "Land Rover",
+  "name": "Range Rover SV",
+  "name_ja": "レンジローバーSV",
+  "version": "日本・2026年11月掲載／BESPOKE SV PATINA EDITION（SV P615・標準ホイールベース、モデル年は未確認）",
+  "intro": "専用のグラデーション塗装を施した、日本向けの特別なSV。短い方のホイールベースを採用した5人乗り仕様だ。",
+  "power": "V8ガソリン／8速AT・AWD",
+  "engine": "4,394 cc",
+  "size": "5,065 × 2,005 × 1,870 mm",
+  "price": "38,000,000円（日本・税込メーカー希望小売価格、全2色・各色限定1台）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "rangerover.com　車両紹介・発表資料",
+      "https://www.rangerover.com/ja-jp/range-rover/special-edition/2026/bespoke-sv-patina-edition.html"
+    ]
+  ],
+  "gallery": "https://www.rangerover.com/ja-jp/range-rover/special-edition/2026/bespoke-sv-patina-edition.html",
+  "photos": []
+}

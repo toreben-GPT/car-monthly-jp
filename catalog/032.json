@@ -1,0 +1,58 @@
+{
+  "id": 32,
+  "brand_id": "lamborghini",
+  "brand": "ランボルギーニ",
+  "brand_en": "Lamborghini",
+  "name": "Urus",
+  "name_ja": "ウルス",
+  "version": "グローバル・Urus SE／2024年発表",
+  "intro": "ウルスのV8に電動モーターを組み合わせたプラグインハイブリッド。充電した電力だけでも走れる高性能SUVだ。",
+  "power": "V8ツインターボ・プラグインハイブリッド／4WD",
+  "engine": "3,996 cc",
+  "size": "5,123 × 2,181 × 1,638 mm（ミラー込み）",
+  "price": "日本の税込基本価格は未確認。参考：米国2025年型SEの個別装備車の新車時MSRPは339,513米ドル（税・登録費別）。",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "lamborghini-sendai.jp　車両紹介・発表資料",
+      "https://www.lamborghini-sendai.jp/modellineup/urus-se"
+    ],
+    [
+      "lamborghini.com　仕様・価格の資料",
+      "https://www.lamborghini.com/jp-en/%E3%83%A2%E3%83%87%E3%83%AB/urus/urus-se"
+    ],
+    [
+      "ランボルギーニ・ミネアポリス｜個別装備車の新車時MSRP",
+      "https://www.lamborghiniminneapolis.com/inventory/used-2025-lamborghini-urus-se-awd-4d-sport-utility-zpbud6zl4sla39125/"
+    ]
+  ],
+  "gallery": "https://www.lamborghini-sendai.jp/modellineup/urus-se",
+  "photos": [
+    {
+      "file": "commons-32-0-1.webp",
+      "width": 960,
+      "height": 543,
+      "alt": "緑色のSEを前方から見る。撮影車の年式・注文装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_SE_DSC_8524.jpg",
+      "credit": "Alexander Migl",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Lamborghini Urus SE DSC 8524"
+    },
+    {
+      "file": "commons-32-0-2.webp",
+      "width": 960,
+      "height": 522,
+      "alt": "SEのリアスポイラーとテールランプ。撮影車の年式・注文装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_SE_DSC_8521.jpg",
+      "credit": "Alexander Migl",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Lamborghini Urus SE DSC 8521"
+    }
+  ]
+}

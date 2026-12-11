@@ -1,0 +1,93 @@
+{
+  "id": 4,
+  "brand_id": "rolls-royce",
+  "brand": "ロールス・ロイス",
+  "brand_en": "Rolls-Royce",
+  "name": "Spectre",
+  "name_ja": "スペクター",
+  "version": "2022年世界初公開時のSpectre（標準クーペ）",
+  "intro": "長いドアと低いルーフが特徴の4人乗り電動クーペ。ブランドが静かな走りを追求してきた歴史を、電動モーターで引き継いだ。",
+  "power": "電動モーター／四輪駆動",
+  "engine": "該当なし（電気自動車）",
+  "size": "5,453 × 2,080 × 1,559 mm（世界発表値。全高は空車時、全幅のミラー条件は未確認）",
+  "price": "395,000米ドルから（米国・2026年型 Spectre Coupe 標準車、正規販売店掲載額）。税・諸費用の扱いと日本の税込新車価格は未確認。",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "newsroom.rolls-roycemotorcars.com　車両紹介・発表資料",
+      "https://newsroom.rolls-roycemotorcars.com/rolls-royce-spectre-unveiled-the-marques-first-fully-electric-motor-car/"
+    ],
+    [
+      "米国正規販売店パラマス｜2026年型の新車開始価格",
+      "https://www.rollsroycemotorcarsparamus.com/showroom/index.htm"
+    ]
+  ],
+  "gallery": "https://newsroom.rolls-roycemotorcars.com/rolls-royce-spectre-unveiled-the-marques-first-fully-electric-motor-car/",
+  "photos": [
+    {
+      "file": "commons-4-0-9.webp",
+      "width": 960,
+      "height": 461,
+      "alt": "海外撮影の2023年型。青いクーペの側面。",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Rolls-Royce_Spectre_EV_-_102kWh_(585PS)_Electric_-_Wittering_Blue_-_06-2024,_Side.jpg",
+      "credit": "Harvey Bold",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "license": "CC0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "2023 Rolls-Royce Spectre EV - 102kWh (585PS) Electric - Wittering Blue - 06-2024, Side",
+      "view": "外観"
+    },
+    {
+      "file": "commons-4-0-3.webp",
+      "width": 960,
+      "height": 630,
+      "alt": "モナコで撮影したツートーンのスペクター。撮影車の年式・注文仕様は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Spectre,_Monaco_(20260620-IMG_3854).jpg",
+      "credit": "Matti Blume",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "Rolls-Royce Spectre, Monaco (20260620-IMG 3854)",
+      "view": "外観"
+    },
+    {
+      "file": "commons-4-0-1.webp",
+      "width": 480,
+      "height": 720,
+      "alt": "IAA 2023展示車。白とピンクの表皮を組み合わせた前席。",
+      "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Spectre_IAA_2023_1X7A0753.jpg",
+      "credit": "Alexander-93",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "Rolls-Royce Spectre IAA 2023 1X7A0753"
+    },
+    {
+      "file": "commons-4-0-2.webp",
+      "width": 960,
+      "height": 641,
+      "alt": "IAA 2023展示車。ドア内張りに施されたピンクのアクセント。",
+      "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Spectre_IAA_2023_1X7A0754.jpg",
+      "credit": "Alexander-93",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "Rolls-Royce Spectre IAA 2023 1X7A0754"
+    },
+    {
+      "file": "commons-4-0-4.webp",
+      "width": 719,
+      "height": 720,
+      "alt": "IAA 2023展示車。開いたドアから見えるシートと乗降口。",
+      "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Spectre_IAA_2023_1X7A0749.jpg",
+      "credit": "Alexander-93",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "Rolls-Royce Spectre IAA 2023 1X7A0749"
+    }
+  ]
+}

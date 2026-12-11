@@ -1,0 +1,27 @@
+{
+  "id": 18,
+  "brand_id": "lincoln",
+  "brand": "リンカーン",
+  "brand_en": "Lincoln",
+  "name": "Navigator",
+  "name_ja": "ナビゲーター",
+  "version": "米国・2026年型 Premiere 4×4／標準ホイールベース",
+  "intro": "ショーファー用途にも使える3列シートの大型SUV。ここで取り上げる標準長に加え、荷室を延長したLもある。",
+  "power": "V6ツインターボ／4WD",
+  "engine": "3.5 L",
+  "size": "210.0 × 94.6 × 78.0 in（ミラー展開時）",
+  "price": "91,995米ドルから（米国・2026年型Premiere、メーカー掲載開始額。税・登録諸費用別）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "リンカーン｜Premiereの主要諸元・写真",
+      "https://www.lincoln.com/luxury-suvs/navigator/2026/models/premiere/"
+    ],
+    [
+      "リンカーン｜米国2026年型の新車価格",
+      "https://www.lincoln.com/luxury-suvs/navigator/2026/models/"
+    ]
+  ],
+  "gallery": "https://www.lincoln.com/luxury-suvs/navigator/2026/models/premiere/",
+  "photos": []
+}

@@ -1,0 +1,54 @@
+{
+  "id": 5,
+  "brand_id": "bentley",
+  "brand": "ベントレー",
+  "brand_en": "Bentley",
+  "name": "Flying Spur",
+  "name_ja": "フライングスパー",
+  "version": "2024年発表の第4世代／Mulliner（寸法はメーカー国際仕様）",
+  "intro": "長距離を走るための4ドアサルーン。V8とモーターを組み合わせ、後席の快適さと追い越し時の加速を両立させた。",
+  "power": "4.0 L V8ツインターボ＋電動モーター／プラグインハイブリッド",
+  "engine": "3,996 cc",
+  "size": "5,316 × 2,220 × 1,474 mm（幅はミラー込み）",
+  "price": "39,530,000円（日本・第4世代Mullinerの車両本体価格、消費税込）。国内メーカー価格表の掲載額。適用モデル年・改定日は未確認。オプション・登録諸費用は別。",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "ベントレー｜対象グレードの仕様・寸法・写真",
+      "https://www.bentleymotors.com/en/models/flying-spur/flying-spur-mulliner.html"
+    ],
+    [
+      "ベントレー モーターズ ジャパン｜モデル別の税込車両本体価格",
+      "https://www.bentleymotors.jp/models/modelslist.html/1000"
+    ]
+  ],
+  "gallery": "https://www.bentleymotors.com/en/models/flying-spur/flying-spur-mulliner.html",
+  "photos": [
+    {
+      "file": "commons-5-0-1.webp",
+      "width": 960,
+      "height": 642,
+      "alt": "海外撮影のマリナー。前方斜めから見たグリルと車体。日本仕様との装備差は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Bentley_Flying_Spur_Mulliner_(2024)_DSC_6974.jpg",
+      "credit": "Alexander Migl",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Bentley Flying Spur Mulliner (2024) DSC 6974"
+    },
+    {
+      "file": "commons-5-0-8.webp",
+      "width": 960,
+      "height": 532,
+      "alt": "海外撮影のマリナー。側面からフロントにかけての造形。日本仕様との装備差は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Bentley_Flying_Spur_Mulliner_(2024)_DSC_6973.jpg",
+      "credit": "Alexander Migl",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Bentley Flying Spur Mulliner (2024) DSC 6973"
+    }
+  ]
+}

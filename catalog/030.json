@@ -1,0 +1,80 @@
+{
+  "id": 30,
+  "brand_id": "toyota",
+  "brand": "トヨタ",
+  "brand_en": "Toyota",
+  "name": "Camry",
+  "name_ja": "カムリ",
+  "version": "日本・2026年12月発売予定 Z",
+  "intro": "米国ケンタッキー工場から日本へ届くハイブリッドセダン。低い鼻先と後ろ姿の両方にハンマーヘッドの意匠を採用した。",
+  "power": "直4ハイブリッド",
+  "engine": "2,487 cc",
+  "size": "4,920 × 1,840 × 1,450 mm",
+  "price": "5,200,000円（日本・2026年11月発表、税込。12月23日発売予定）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "global.toyota　車両紹介・発表資料",
+      "https://global.toyota/jp/newsroom/toyota/44987379.html"
+    ],
+    [
+      "toyota.jp　仕様・価格の資料",
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-CAMRY/202612/10165891/"
+    ]
+  ],
+  "gallery": "https://global.toyota/jp/newsroom/toyota/44987379.html",
+  "photos": [
+    {
+      "file": "camry-1.webp",
+      "width": 1120,
+      "height": 630,
+      "alt": "斜め前から見たボディ。カムリZの外観。シルバーメタリックの車体",
+      "source": "https://global.toyota/pages/news/images/2026/11/25/1330/20261125_01_01_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/index.html",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "カムリZの外観。シルバーメタリックの車体"
+    },
+    {
+      "file": "camry-4.webp",
+      "width": 1120,
+      "height": 630,
+      "alt": "運転席とセンターコンソール。カムリZのブラック内装",
+      "source": "https://global.toyota/pages/news/images/2026/11/25/1330/20261125_01_04_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/index.html",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "カムリZのブラック内装"
+    },
+    {
+      "file": "camry-11.webp",
+      "width": 1120,
+      "height": 630,
+      "alt": "前席とインストルメントパネル。カムリZのフロマージュ内装",
+      "source": "https://global.toyota/pages/news/images/2026/11/25/1330/20261125_01_11_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/index.html",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "カムリZのフロマージュ内装"
+    },
+    {
+      "file": "camry-2.webp",
+      "width": 1120,
+      "height": 630,
+      "alt": "正面から見たヘッドランプとグリル。別角度から見たシルバーメタリックのカムリZ",
+      "source": "https://global.toyota/pages/news/images/2026/11/25/1330/20261125_01_02_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/index.html",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "別角度から見たシルバーメタリックのカムリZ"
+    }
+  ]
+}

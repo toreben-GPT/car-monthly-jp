@@ -1,0 +1,80 @@
+{
+  "id": 22,
+  "brand_id": "lexus",
+  "brand": "レクサス",
+  "brand_en": "Lexus",
+  "name": "LM",
+  "name_ja": "LM（エルエム）",
+  "version": "日本・2023 LM500h EXECUTIVE／4人乗り",
+  "intro": "後席の2人が向き合うのは、前席との間を仕切る大きなスクリーン。運転中の会話や仕事、休息まで考えたミニバンだ。",
+  "power": "直4ターボハイブリッド／AWD",
+  "engine": "2.4 L",
+  "size": "5,125 × 1,890 × 1,955 mm（標準仕様）",
+  "price": "20,000,000円（日本・2023年発表時税込）。確認時の同グレード国内掲載額は20,300,000円から（適用モデル年は未確認）。",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "global.toyota　車両紹介・発表資料",
+      "https://global.toyota/jp/newsroom/lexus/39917386.html"
+    ],
+    [
+      "レクサス｜国内LM500hの主要諸元・現行価格",
+      "https://lexus.jp/models/lm/features/price_package/"
+    ]
+  ],
+  "gallery": "https://global.toyota/jp/newsroom/lexus/39917386.html",
+  "photos": [
+    {
+      "file": "atlas-22-1.webp",
+      "width": 960,
+      "height": 540,
+      "alt": "ソニックチタニウムのLM500hを前方から見る。",
+      "source": "https://global.toyota/pages/news/images/2023/10/19/1330/a01_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "LM500h（エクステリアカラー ： ソニックチタニウム）"
+    },
+    {
+      "file": "atlas-22-2.webp",
+      "width": 960,
+      "height": 537,
+      "alt": "横から見たLM500h。スライドドアとルーフライン。",
+      "source": "https://global.toyota/pages/news/images/2023/10/19/1330/a02_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "LM500h（エクステリアカラー ： ソニックチタニウム）"
+    },
+    {
+      "file": "atlas-22-9.webp",
+      "width": 960,
+      "height": 646,
+      "alt": "ソリスホワイトの室内と前席。",
+      "source": "https://global.toyota/pages/news/images/2023/10/19/1330/a09_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "LM500h（インテリアカラー ： ソリスホワイト）"
+    },
+    {
+      "file": "atlas-22-10.webp",
+      "width": 960,
+      "height": 604,
+      "alt": "4人乗り仕様の後席から見た大型ディスプレイ。",
+      "source": "https://global.toyota/pages/news/images/2023/10/19/1330/a10_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "LM500h（インテリアカラー ： ソリスホワイト）"
+    }
+  ]
+}

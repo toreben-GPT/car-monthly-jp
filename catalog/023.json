@@ -1,0 +1,93 @@
+{
+  "id": 23,
+  "brand_id": "lexus",
+  "brand": "レクサス",
+  "brand_en": "Lexus",
+  "name": "LX",
+  "name_ja": "LX（エルエックス）",
+  "version": "日本・2022 LX600 EXECUTIVE／型式 3BA-VJA310W",
+  "intro": "悪路を進むためのラダーフレームを持ちながら、後席は左右独立の2座。リクライニングした乗員のために専用の読書灯まで備える。",
+  "power": "V6ツインターボ／10速AT・AWD",
+  "engine": "3,444 cc",
+  "size": "5,100 × 1,990 × 1,895 mm（22インチタイヤ装着時）",
+  "price": "18,000,000円（日本・2022年発売時税込）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "global.toyota　車両紹介・発表資料",
+      "https://global.toyota/jp/newsroom/lexus/36487640.html"
+    ],
+    [
+      "トヨタ自動車｜発売当時のグレード別主要諸元",
+      "https://toyota.jp/ucar/catalog/brand-LEXUS/car-LX/202201/10141613/"
+    ]
+  ],
+  "gallery": "https://global.toyota/jp/newsroom/lexus/36487640.html",
+  "photos": [
+    {
+      "file": "atlas-23-1.webp",
+      "width": 960,
+      "height": 479,
+      "alt": "橋を走るフロント斜めからの姿。LX600“EXECUTIVE”（マンガンラスター）＜オプション装着車＞",
+      "source": "https://global.toyota/pages/news/images/2022/01/12/1330_LX/20220112_01_02_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "LX600“EXECUTIVE”（マンガンラスター）＜オプション装着車＞"
+    },
+    {
+      "file": "atlas-23-2.webp",
+      "width": 960,
+      "height": 625,
+      "alt": "車体側面とフロントグリル。LX600“EXECUTIVE”（マンガンラスター）＜オプション装着車＞",
+      "source": "https://global.toyota/pages/news/images/2022/01/12/1330_LX/20220112_01_03_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "LX600“EXECUTIVE”（マンガンラスター）＜オプション装着車＞"
+    },
+    {
+      "file": "atlas-23-23.webp",
+      "width": 960,
+      "height": 464,
+      "alt": "ブラックのシート配置。インテリアカラー ： “EXECUTIVE”専用ブラック",
+      "source": "https://global.toyota/pages/news/images/2022/01/12/1330_LX/20220112_01_24_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "インテリアカラー ： “EXECUTIVE”専用ブラック"
+    },
+    {
+      "file": "atlas-23-24.webp",
+      "width": 960,
+      "height": 461,
+      "alt": "サンフレアブラウンのシート配置。インテリアカラー ： “EXECUTIVE”専用サンフレアブラウン",
+      "source": "https://global.toyota/pages/news/images/2022/01/12/1330_LX/20220112_01_25_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "インテリアカラー ： “EXECUTIVE”専用サンフレアブラウン"
+    },
+    {
+      "file": "atlas-23-31.webp",
+      "width": 960,
+      "height": 648,
+      "alt": "後席の独立パワーシート。“EXECUTIVE”専用リヤパワーシート",
+      "source": "https://global.toyota/pages/news/images/2022/01/12/1330_LX/20220112_01_32_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "“EXECUTIVE”専用リヤパワーシート"
+    }
+  ]
+}

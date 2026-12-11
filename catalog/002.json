@@ -1,0 +1,31 @@
+{
+  "id": 2,
+  "brand_id": "rolls-royce",
+  "brand": "ロールス・ロイス",
+  "brand_en": "Rolls-Royce",
+  "name": "Ghost",
+  "name_ja": "ゴースト",
+  "version": "日本・2024年世界発表のGhost Series II 標準仕様",
+  "intro": "縦のグリルに沿ってライトが折れ曲がる端正なセダン。後席に人を迎えつつ、自分でハンドルを握る楽しさにも力を注いだ。",
+  "power": "ガソリンV12ツインターボ／四輪駆動",
+  "engine": "6.75 L",
+  "size": "5,545 × 2,000 × 1,570 mm（国土交通省申請値）",
+  "price": "日本の税込価格は一次資料で未確認。参考：米国2027年型は368,000米ドルから（現地正規販売店掲載額、税・諸費用の扱いは未確認）。",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "ロールス・ロイス・モーター・カーズ広島｜日本標準車の寸法・車両写真",
+      "https://rolls-roycemotorcars-balcom.com/lineup/ghost-series-ii/"
+    ],
+    [
+      "ロールス・ロイス｜シリーズII発表資料",
+      "https://newsroom.rolls-roycemotorcars.com/ghost-series-ii-the-most-advanced-driver-focused-v12-rolls-royce-ever-created/"
+    ],
+    [
+      "ロールス・ロイス・モーター・カーズ・パラマス｜米国新車価格",
+      "https://www.rollsroycemotorcarsparamus.com/showroom/index.htm"
+    ]
+  ],
+  "gallery": "https://rolls-roycemotorcars-balcom.com/lineup/ghost-series-ii/",
+  "photos": []
+}

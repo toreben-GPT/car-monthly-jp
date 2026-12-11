@@ -1,0 +1,67 @@
+{
+  "id": 14,
+  "brand_id": "ford",
+  "brand": "フォード",
+  "brand_en": "Ford",
+  "name": "Mustang",
+  "name_ja": "マスタング",
+  "version": "米国・2026 GT Fastback",
+  "intro": "長いボンネットに5リッターV8を載せたファストバック。電動SUVのMach-Eとは異なる、2ドアクーペの系譜を継ぐ。",
+  "power": "自然吸気V8ガソリン／後輪駆動",
+  "engine": "5.0 L",
+  "size": "189.4 × 81.9 × 55.0 in（メーカー図の幅）",
+  "price": "46,800 USDから（米国MSRP、税・諸費用別）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "ford.com　車両紹介・発表資料",
+      "https://www.ford.com/cars/mustang/models/gt-fastback/"
+    ],
+    [
+      "ford.com　仕様・価格の資料",
+      "https://www.ford.com/cars/mustang/"
+    ]
+  ],
+  "gallery": "https://www.ford.com/cars/mustang/models/gt-fastback/",
+  "photos": [
+    {
+      "file": "commons-14-0-4.webp",
+      "width": 960,
+      "height": 511,
+      "alt": "第7世代GTの海外展示車。青いボディを後方から見る。",
+      "source": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9222.jpg",
+      "credit": "Alexander Migl",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Ford Mustang VII GT Rutesheimer Autoschau 2025 DSC 9222"
+    },
+    {
+      "file": "commons-14-0-6.webp",
+      "width": 960,
+      "height": 452,
+      "alt": "第7世代GT。リアフェンダーとテールランプ。",
+      "source": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_VII_GT_DSC_0744.jpg",
+      "credit": "Alexander-93",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Ford Mustang VII GT DSC 0744"
+    },
+    {
+      "file": "commons-14-1-2.webp",
+      "width": 960,
+      "height": 640,
+      "alt": "S650型5.0 GTの運転席。撮影車のモデル年・装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_S650_5.0_GT_interior.jpg",
+      "credit": "Ethan Llamas",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "Ford Mustang S650 5.0 GT interior"
+    }
+  ]
+}

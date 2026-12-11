@@ -1,0 +1,45 @@
+{
+  "id": 40,
+  "brand_id": "honda",
+  "brand": "ホンダ",
+  "brand_en": "Honda",
+  "name": "Civic Type R",
+  "name_ja": "シビック タイプR",
+  "version": "日本・2025年1月発売／6BA-FL5 TYPE R RACING BLACK Package（モデル年は未確認）",
+  "intro": "5ドアの車体に、前輪駆動と6速MTを組み合わせたスポーツモデル。RACING BLACK Packageは黒を基調とした室内が特徴だ。",
+  "power": "直4 VTECターボ／6速MT・前輪駆動",
+  "engine": "1,995 cc",
+  "size": "4,595 × 1,890 × 1,405 mm",
+  "price": "5,998,300円（日本・2025年1月発売時のメーカー希望小売価格、消費税10％込み）",
+  "checked": "2026-12-11",
+  "sources": [
+    [
+      "honda.co.jp　車両紹介・発表資料",
+      "https://www.honda.co.jp/CIVICTYPE-R/webcatalog/type/list/"
+    ],
+    [
+      "honda.co.jp　仕様・価格の資料",
+      "https://www.honda.co.jp/CIVICTYPE-R/common/pdf/civictype-r_spec_list.pdf"
+    ],
+    [
+      "Honda｜国内発売時の仕様・税込価格と写真",
+      "https://global.honda/jp/news/2025/4250110-civic.html"
+    ]
+  ],
+  "gallery": "https://global.honda/jp/news/2025/4250110-civic.html",
+  "photos": [
+    {
+      "file": "commons-240-0-1.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "大阪オートメッセ2025のRACING BLACK Package展示車。窓越しに見た前席。撮影車のモデル年と個別装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2025_(58)_-_Honda_CIVIC_TYPE_R_RACING_BLACK_Package_(6BA-FL5).jpg",
+      "credit": "Tokumeigakarinoaoshima",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "license": "CC0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "Osaka Auto Messe 2025 (58) - Honda CIVIC TYPE R RACING BLACK Package (6BA-FL5)",
+      "view": "内装"
+    }
+  ]
+}

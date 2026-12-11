@@ -1,0 +1,76 @@
+{
+  "id": 21,
+  "brand_id": "toyota",
+  "brand": "トヨタ",
+  "brand_en": "Toyota",
+  "name": "Century",
+  "name_ja": "センチュリー（SUV型）",
+  "version": "日本・2023年発表／4人乗り",
+  "intro": "後席のドアが大きく開く、背の高いショーファーカー。床の高さとステップの配置まで、後席に乗り降りする人を軸に決めている。",
+  "power": "V6プラグインハイブリッド／E-Four Advanced",
+  "engine": "3.5 L",
+  "size": "5,205 × 1,990 × 1,805 mm",
+  "price": "25,000,000円（日本・2023年発表時税込）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "global.toyota　車両紹介・発表資料",
+      "https://global.toyota/jp/newsroom/toyota/39708855.html"
+    ]
+  ],
+  "gallery": "https://global.toyota/jp/newsroom/toyota/39708855.html",
+  "photos": [
+    {
+      "file": "atlas-21-2.webp",
+      "width": 960,
+      "height": 506,
+      "alt": "日本発表仕様。前方から見たツートーンの車体",
+      "source": "https://global.toyota/pages/news/images/2023/09/06/1400/003_s.png",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "センチュリー（黎明（れいめい）プロミネントグレー×シルバー）"
+    },
+    {
+      "file": "atlas-21-4.webp",
+      "width": 960,
+      "height": 506,
+      "alt": "日本発表仕様。後方から見たツートーンの車体",
+      "source": "https://global.toyota/pages/news/images/2023/09/06/1400/008_s.png",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "センチュリー（黎明（れいめい）プロミネントグレー×シルバー）"
+    },
+    {
+      "file": "commons-321-0-1.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "2023年大阪の展示車。後席から見る前席背面のスクリーン。",
+      "source": "https://commons.wikimedia.org/wiki/File:Osaka_Mobility_Show_2023_(22)_-_TOYOTA_CENTURY_(6LA-GRG75-CNXGB).jpg",
+      "credit": "Tokumeigakarinoaoshima",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "Osaka Mobility Show 2023 (22) - TOYOTA CENTURY (6LA-GRG75-CNXGB)",
+      "view": "内装"
+    },
+    {
+      "file": "commons-321-0-2.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "2023年大阪の展示車。右ハンドルの運転席。",
+      "source": "https://commons.wikimedia.org/wiki/File:Osaka_Mobility_Show_2023_(21)_-_TOYOTA_CENTURY_(6LA-GRG75-CNXGB).jpg",
+      "credit": "Tokumeigakarinoaoshima",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "Osaka Mobility Show 2023 (21) - TOYOTA CENTURY (6LA-GRG75-CNXGB)",
+      "view": "内装"
+    }
+  ]
+}

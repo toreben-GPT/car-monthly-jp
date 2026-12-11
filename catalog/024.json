@@ -1,0 +1,93 @@
+{
+  "id": 24,
+  "brand_id": "lexus",
+  "brand": "レクサス",
+  "brand_en": "Lexus",
+  "name": "GX",
+  "name_ja": "GX（ジーエックス）",
+  "version": "日本・2025 GX550 OVERTRAIL＋／型式 3BA-VJA252W",
+  "intro": "箱形のボディは車両の四隅を把握しやすい。OVERTRAIL＋は5人乗りで、舗装路の外に向けた足まわりを選ぶ仕様だ。",
+  "power": "V6ツインターボ／10速AT・AWD",
+  "engine": "3,444 cc",
+  "size": "4,970 × 2,000 × 1,925 mm（ヒッチメンバー非装着時）",
+  "price": "11,950,000円（日本・2025年4月発表時税込）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "global.toyota　車両紹介・発表資料",
+      "https://global.toyota/jp/newsroom/lexus/42528605.html"
+    ],
+    [
+      "トヨタ自動車｜発売当時のグレード別主要諸元",
+      "https://toyota.jp/ucar/catalog/brand-LEXUS/car-GX/202504/10157411/"
+    ]
+  ],
+  "gallery": "https://global.toyota/jp/newsroom/lexus/42528605.html",
+  "photos": [
+    {
+      "file": "atlas-24-3.webp",
+      "width": 960,
+      "height": 559,
+      "alt": "フロントグリルとヘッドランプ。GX550“OVERTRAIL+”フロントデザイン",
+      "source": "https://global.toyota/pages/news/images/2025/04/03/1330/GX550-039_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "GX550“OVERTRAIL+”フロントデザイン"
+    },
+    {
+      "file": "atlas-24-5.webp",
+      "width": 960,
+      "height": 613,
+      "alt": "水平なルーフと側面。GX550“OVERTRAIL+”サイドデザイン",
+      "source": "https://global.toyota/pages/news/images/2025/04/03/1330/GX550-042_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "GX550“OVERTRAIL+”サイドデザイン"
+    },
+    {
+      "file": "atlas-24-7.webp",
+      "width": 960,
+      "height": 611,
+      "alt": "後部のランプとテールゲート。GX550“OVERTRAIL+”リヤデザイン",
+      "source": "https://global.toyota/pages/news/images/2025/04/03/1330/GX550-044_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "GX550“OVERTRAIL+”リヤデザイン"
+    },
+    {
+      "file": "atlas-24-11.webp",
+      "width": 960,
+      "height": 544,
+      "alt": "シャトーのシートと室内。インテリアカラー“OVERTRAIL+”シャトー",
+      "source": "https://global.toyota/pages/news/images/2025/04/03/1330/GX550-097_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "インテリアカラー“OVERTRAIL+”シャトー"
+    },
+    {
+      "file": "atlas-24-12.webp",
+      "width": 960,
+      "height": 544,
+      "alt": "ブラックのシートと室内。インテリアカラー“OVERTRAIL+”ブラック",
+      "source": "https://global.toyota/pages/news/images/2025/04/03/1330/GX550-098_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "インテリアカラー“OVERTRAIL+”ブラック"
+    }
+  ]
+}

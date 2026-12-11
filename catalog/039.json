@@ -1,0 +1,54 @@
+{
+  "id": 39,
+  "brand_id": "nissan",
+  "brand": "日産",
+  "brand_en": "Nissan",
+  "name": "Fairlady Z",
+  "name_ja": "フェアレディZ",
+  "version": "日本・2025年モデル Version ST／6MT",
+  "intro": "V6を前に積む2座の後輪駆動スポーツカー。短いリヤデッキと長いボンネットの間に、運転席を低く置いた。",
+  "power": "V6ツインターボ／6速MT・後輪駆動",
+  "engine": "2,997 cc",
+  "size": "4,380 × 1,845 × 1,315 mm",
+  "price": "6,759,500円（日本・2025年モデル、税込）",
+  "checked": "2026-12-11",
+  "sources": [
+    [
+      "global.nissannews.com　車両紹介・発表資料",
+      "https://global.nissannews.com/ja-JP/releases/241108-01-j?origin=channel-d86001b90c951c68cb6cc402d7037340"
+    ],
+    [
+      "日産｜2025年モデルの主要諸元（PDF）",
+      "https://history.nissan.co.jp/ARCHIVES/PDF/Z/RZ34/20241108/z_specsheet.pdf"
+    ]
+  ],
+  "gallery": "https://global.nissannews.com/ja-JP/releases/241108-01-j?origin=channel-d86001b90c951c68cb6cc402d7037340",
+  "photos": [
+    {
+      "file": "commons-39-0-1.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "RZ34型Version STのリア。撮影車のモデル年と個別装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Nissan_Fairlady_Z_Version_ST_(3BA-RZ34)_rear.jpg",
+      "credit": "Tokumeigakarinoaoshima",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Nissan Fairlady Z Version ST (3BA-RZ34) rear"
+    },
+    {
+      "file": "commons-39-1-3.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "RZ34型Version ST・6速MTの運転席。撮影車のモデル年と個別装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Nissan_Fairlady_Z_Version_ST_6MT_(3BA-RZ34)_interior.jpg",
+      "credit": "Tokumeigakarinoaoshima",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "Nissan Fairlady Z Version ST 6MT (3BA-RZ34) interior"
+    }
+  ]
+}

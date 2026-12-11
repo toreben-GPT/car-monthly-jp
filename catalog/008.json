@@ -1,0 +1,54 @@
+{
+  "id": 8,
+  "brand_id": "mercedes-maybach",
+  "brand": "メルセデス・マイバッハ",
+  "brand_en": "Mercedes-Maybach",
+  "name": "S-Class",
+  "name_ja": "Sクラス",
+  "version": "日本・S 580（ISG）MP202701（国内モデル識別コード。モデル年は別途未確認）",
+  "intro": "後席から見たドアの開口部と、ゆったりしたホイールベースが特徴。2列目を移動中にくつろぐ場所として設計したサルーン。",
+  "power": "V8ガソリン＋ISG",
+  "engine": "4.0 L",
+  "size": "5,485 × 1,920 × 1,510 mm",
+  "price": "34,150,000円（日本・税込）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "mercedes-benz.co.jp　車両紹介・発表資料",
+      "https://www.mercedes-benz.co.jp/passengercars/models/saloon/mercedes-maybach-s-class/overview.html"
+    ],
+    [
+      "mercedes-benz.co.jp　仕様・価格の資料",
+      "https://www.mercedes-benz.co.jp/passengercars/cars-guide/price-list.html"
+    ]
+  ],
+  "gallery": "https://www.mercedes-benz.co.jp/passengercars/models/saloon/mercedes-maybach-s-class/overview.html",
+  "photos": [
+    {
+      "file": "commons-8-0-3.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "Z223型S 580の海外撮影車。ツートーンの車体後部。撮影車のモデル年と掲載仕様との装備差は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Maybach_Z223_S_580_4MATIC_Obsidian_Black_Manufaktur_Diamond_White_Metallic_(10).jpg",
+      "credit": "Damian B Oh",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Mercedes-Maybach Z223 S 580 4MATIC Obsidian Black Manufaktur Diamond White Metallic (10)"
+    },
+    {
+      "file": "commons-8-0-4.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "Z223型S 580の海外撮影車。黒いセダンの後方斜めからの姿。撮影車のモデル年と掲載仕様との装備差は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Maybach_Z223_S_580_4Matic_Obsidian_Black_(16).jpg",
+      "credit": "Damian B Oh",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Mercedes-Maybach Z223 S 580 4Matic Obsidian Black (16)"
+    }
+  ]
+}

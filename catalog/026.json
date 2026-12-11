@@ -1,0 +1,80 @@
+{
+  "id": 26,
+  "brand_id": "toyota",
+  "brand": "トヨタ",
+  "brand_en": "Toyota",
+  "name": "Crown Sedan",
+  "name_ja": "クラウン セダン",
+  "version": "日本・2023 Z ハイブリッド／型式 6AA-AZSH32",
+  "intro": "長いホイールベースで後席の足元を確保した後輪駆動セダン。燃料電池車とハイブリッド車のうち、ここでは後者を取り上げる。",
+  "power": "直4ハイブリッド／後輪駆動",
+  "engine": "2,487 cc",
+  "size": "5,030 × 1,890 × 1,475 mm",
+  "price": "7,300,000円（日本・2023年発表時税込）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "global.toyota　車両紹介・発表資料",
+      "https://global.toyota/jp/newsroom/toyota/39935720.html"
+    ],
+    [
+      "toyota.jp　仕様・価格の資料",
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-CROWN/202311/10151413/"
+    ]
+  ],
+  "gallery": "https://global.toyota/jp/newsroom/toyota/39935720.html",
+  "photos": [
+    {
+      "file": "atlas-26-0.webp",
+      "width": 960,
+      "height": 431,
+      "alt": "横から見たセダンのシルエット。Z（ハイブリッド車）（プレシャスメタル）＜オプション装着車＞",
+      "source": "https://global.toyota/pages/news/images/2023/11/02/1330/001_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Z（ハイブリッド車）（プレシャスメタル）＜オプション装着車＞"
+    },
+    {
+      "file": "atlas-26-2.webp",
+      "width": 960,
+      "height": 540,
+      "alt": "フロントと車体側面。Z（ハイブリッド車）（プレシャスメタル）＜オプション装着車＞",
+      "source": "https://global.toyota/pages/news/images/2023/11/02/1330/003_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Z（ハイブリッド車）（プレシャスメタル）＜オプション装着車＞"
+    },
+    {
+      "file": "atlas-26-1.webp",
+      "width": 960,
+      "height": 540,
+      "alt": "運転席とセンターコンソール。Z（ハイブリッド車）（内装色 ： ブラック）＜オプション装着車＞",
+      "source": "https://global.toyota/pages/news/images/2023/11/02/1330/002_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "Z（ハイブリッド車）（内装色 ： ブラック）＜オプション装着車＞"
+    },
+    {
+      "file": "atlas-26-5.webp",
+      "width": 960,
+      "height": 540,
+      "alt": "後席とセンターアームレスト。Z（ハイブリッド車）（内装色 ： ブラック）＜オプション装着車＞",
+      "source": "https://global.toyota/pages/news/images/2023/11/02/1330/006_s.jpg",
+      "credit": "トヨタ自動車（メーカー提供、撮影者個人名の記載なし）",
+      "terms": "https://global.toyota/jp/downloadable-assets/",
+      "license": "報道目的で利用",
+      "edit": "比率を保って縮小・WebP変換",
+      "view": "内装",
+      "title": "Z（ハイブリッド車）（内装色 ： ブラック）＜オプション装着車＞"
+    }
+  ]
+}

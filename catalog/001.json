@@ -1,0 +1,84 @@
+{
+  "id": 1,
+  "brand_id": "rolls-royce",
+  "brand": "ロールス・ロイス",
+  "brand_en": "Rolls-Royce",
+  "name": "Phantom",
+  "name_ja": "ファントム",
+  "version": "米国・2027年型 Phantom Sedan／標準ホイールベース",
+  "intro": "後席を中心に仕立てる旗艦サルーン。インストルメントパネルには、作品を飾れる横長の「ギャラリー」がある。",
+  "power": "V12ツインターボ",
+  "engine": "6.7 L（米国正規販売店の公称表記）",
+  "size": "5,771 × 2,017 × 1,646 mm",
+  "price": "550,000米ドルから（米国正規販売店掲載額。税・諸費用の扱いと日本価格は未確認）",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "rolls-roycemotorcars.com　車両紹介・発表資料",
+      "https://www.rolls-roycemotorcars.com/ja_JP/showroom/phantom.html"
+    ],
+    [
+      "米国正規販売店 Braman・2027年型の主要諸元",
+      "https://www.rollsroycebraman.com/showroom/2027/Rolls-Royce/Phantom/Sedan.htm"
+    ],
+    [
+      "米国正規販売店 Paramus・2027年型の開始価格",
+      "https://www.rollsroycemotorcarsparamus.com/models/rolls-royce-phantom-paramus-nj.htm"
+    ]
+  ],
+  "gallery": "https://www.rolls-roycemotorcars.com/ja_JP/showroom/phantom.html",
+  "photos": [
+    {
+      "file": "commons-501-0-5.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "シリーズIIの海外撮影車（年式・注文仕様は未確認）。正面斜めから見たグリルと車体。",
+      "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Phantom_VIII_Series_II_Monteverde_Black_Peony_Pink_(1).jpg",
+      "credit": "Damian B Oh",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "Rolls-Royce Phantom VIII Series II Monteverde Black Peony Pink (1)",
+      "view": "外観"
+    },
+    {
+      "file": "commons-501-0-6.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "シリーズIIの海外撮影車（年式・注文仕様は未確認）。後方から見たトランクと側面。",
+      "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Phantom_VIII_Series_II_Anthracite_Tempest_Grey_(22).jpg",
+      "credit": "Damian B Oh",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "Rolls-Royce Phantom VIII Series II Anthracite Tempest Grey (22)",
+      "view": "外観"
+    },
+    {
+      "file": "commons-201-0-1.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "シリーズIIの海外撮影車（年式・注文仕様は未確認）。開いたドア越しの前席。",
+      "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Phantom_VIII_Series_II_Scivaro_Grey_Peony_Pink_Iceland_Moss_(5).jpg",
+      "credit": "Damian B Oh",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "Rolls-Royce Phantom VIII Series II Scivaro Grey Peony Pink Iceland Moss (5)",
+      "view": "内装"
+    },
+    {
+      "file": "commons-201-0-6.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "シリーズIIの海外撮影車（年式・注文仕様は未確認）。ダッシュボードと運転席。",
+      "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Phantom_VIII_Series_II_Scivaro_Grey_Peony_Pink_Iceland_Moss_(2).jpg",
+      "credit": "Damian B Oh",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "title": "Rolls-Royce Phantom VIII Series II Scivaro Grey Peony Pink Iceland Moss (2)",
+      "view": "内装"
+    }
+  ]
+}

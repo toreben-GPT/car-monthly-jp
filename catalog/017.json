@@ -1,0 +1,41 @@
+{
+  "id": 17,
+  "brand_id": "gmc",
+  "brand": "GMC",
+  "brand_en": "GMC",
+  "name": "Hummer EV",
+  "name_ja": "ハマーEV",
+  "version": "米国・2026 HUMMER EV SUV 2X",
+  "intro": "背面にスペアタイヤを背負う5人乗り電動SUV。ピックアップとはボディが異なる。",
+  "power": "電動モーター／四輪駆動",
+  "engine": "該当なし（電気自動車）",
+  "size": "206.70 × 86.46 × 77.80 インチ（幅はミラー除く）",
+  "price": "97,200米ドルから（米国2026年型2X、税・登録諸費用別）。メーカーの構成比較ページでは99,895米ドルから。差額の内訳は未確認。",
+  "checked": "2026-12-10",
+  "sources": [
+    [
+      "gmc.com　車両紹介・発表資料",
+      "https://www.gmc.com/electric/hummer-ev/suv"
+    ],
+    [
+      "GMC｜2026年型2Xの価格比較と主要諸元",
+      "https://www.gmc.com/byo-vc/client/en/US/gmc/hummersuv/2026/hummersuv/trims/compare?selectedIndex=1"
+    ]
+  ],
+  "gallery": "https://www.gmc.com/electric/hummer-ev/suv",
+  "photos": [
+    {
+      "file": "commons-17-0-5.webp",
+      "width": 960,
+      "height": 640,
+      "alt": "黒のSUV 2X。フロントと車体側面。撮影車のモデル年・装備差は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:GMC_Hummer_EV_SUV_2x_Black_Raven_8_plate_01.jpg",
+      "credit": "Ethan Llamas",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "GMC Hummer EV SUV 2x Black Raven 8 plate 01"
+    }
+  ]
+}

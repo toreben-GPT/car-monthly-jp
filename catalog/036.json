@@ -1,0 +1,54 @@
+{
+  "id": 36,
+  "brand_id": "aston-martin",
+  "brand": "アストンマーティン",
+  "brand_en": "Aston Martin",
+  "name": "DB12",
+  "name_ja": "DB12",
+  "version": "日本・DB12 クーペ／2023年発表世代",
+  "intro": "前にV8、後ろに駆動輪を置く長距離向けクーペ。ボンネットから後輪に続く起伏と幅広い後ろ姿が見どころだ。",
+  "power": "V8ツインターボ／後輪駆動",
+  "engine": "4.0 L",
+  "size": "4,725 × 1,980 × 1,295 mm（ミラー除く）",
+  "price": "30,900,000円（日本正規販売店の車両本体価格。税区分は当該表示で未確認）。掲載価格の適用モデル年は未確認。",
+  "checked": "2026-12-11",
+  "sources": [
+    [
+      "sky-g.org　車両紹介・発表資料",
+      "https://www.sky-g.org/astonmartin/model/db12/?post_id=64368"
+    ],
+    [
+      "astonmartin.com　仕様・価格の資料",
+      "https://www.astonmartin.com/en-us/models/db12"
+    ]
+  ],
+  "gallery": "https://www.sky-g.org/astonmartin/model/db12/?post_id=64368",
+  "photos": [
+    {
+      "file": "commons-36-0-1.webp",
+      "width": 960,
+      "height": 640,
+      "alt": "海外撮影のDB12クーペを前方から見る。撮影車の注文装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB12_1X7A1921.jpg",
+      "credit": "Alexander-93",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Aston Martin DB12 1X7A1921"
+    },
+    {
+      "file": "commons-36-0-2.webp",
+      "width": 960,
+      "height": 480,
+      "alt": "同車のリアウィンドウとテールランプ。撮影車の注文装備は未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB12_1X7A1934.jpg",
+      "credit": "Alexander-93",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "CC BY-SA 4.0",
+      "edit": "原写真の比率を保って縮小・WebP変換",
+      "view": "外観",
+      "title": "Aston Martin DB12 1X7A1934"
+    }
+  ]
+}
