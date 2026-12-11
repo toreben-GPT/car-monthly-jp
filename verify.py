@@ -1,4 +1,5 @@
 """Exercise the magazine under a project subpath using headless Chromium."""
+import json
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -30,6 +31,22 @@ with TemporaryDirectory() as directory, sync_playwright() as pw:
         page.locator('section article a').last.click()
         assert '/story-' in page.url
         page.get_by_role('link',name='最新号',exact=True).click()
+        records = [json.loads(path.read_text()) for path in sorted((docs.parent/'catalog').glob('*.json'))]
+        for car in records:
+            page.get_by_role('link', name='車種図鑑', exact=True).first.click()
+            page.locator(f'a[href="brand-{car["brand_id"]}.html"]').click()
+            page.locator(f'a[href="car-{car["id"]:03}.html"]').click()
+            assert page.locator('h1').inner_text() == car['name']
+            assert page.locator('dl').get_by_text(car['size'],exact=True).count() == 1
+            assert page.get_by_role('link', name='公式の車両紹介・写真を見る',exact=True).count() == 1
+            page.get_by_role('link',name=car['brand']+'の車種一覧に戻る').click()
+            page.get_by_role('link',name='メーカー一覧に戻る').click()
+            page.goto(base)
+        page.get_by_role('link',name='車種図鑑',exact=True).click()
+        page.get_by_label('メーカー・車名で検索').fill('たいかん')
+        assert page.locator('#lookup li:visible').count() == 1
+        page.locator('#lookup li:visible a').click()
+        assert page.url.endswith('/car-035.html')
         for file in docs.glob('*.html'):
             assert page.goto(urljoin(base,file.name)).ok
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
