@@ -27,5 +27,32 @@
     ]
   ],
   "gallery": "https://rolls-roycemotorcars-balcom.com/lineup/cullinan-series-ii/",
-  "photos": []
+  "photos": [
+    {
+      "file": "cullinan-series-ii-yunakov.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "2025年撮影のCullinan Series II。韓国の屋内駐車場に停まる車両を正面斜めから撮影。グレードは未確認。",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Rolls-Royce_Cullinan_Series_II_-_02.jpg",
+      "credit": "Oleg Yunakov",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license": "CC BY-SA 4.0",
+      "edit": "比率を保ち長辺1200px以内へ縮小、WebP品質82に変換",
+      "title": "2025 Rolls-Royce Cullinan Series II - 02",
+      "view": "外観"
+    },
+    {
+      "file": "cullinan-series-ii-black-badge-damian.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "2026年韓国撮影のArctic White外装。現行Cullinan Series IIのBlack Badge仕様を正面から撮影。Black Badge専用外装。",
+      "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Black_Badge_Cullinan_Series_II_Arctic_White_(1).jpg",
+      "credit": "Damian B Oh",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license": "CC BY-SA 4.0",
+      "edit": "比率を保ち長辺1200px以内へ縮小、WebP品質82に変換",
+      "title": "Rolls-Royce Black Badge Cullinan Series II Arctic White (1)",
+      "view": "外観"
+    }
+  ]
 }
